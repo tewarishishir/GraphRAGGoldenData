@@ -187,6 +187,14 @@ You can ask questions in plain English instead of writing Cypher. The app uses *
 
 If Ollama isn’t running or the model isn’t pulled, the app will return a clear error (e.g. “Ollama unavailable. Start Ollama and pull the model.”).
 
+## Evaluation: raw versus golden records
+
+[`eval/`](eval/) holds a small evaluation of the Text2Cypher step. It has 100 questions. The model writes one Cypher query per question, and that same query runs on two graphs: the golden records, and the same source rows with the duplicates left in.
+
+Result of the 2026-12-23 run (`llama3.2`, temperature 0): 77 of 100 correct on golden records and 47 of 100 on raw records. The reference queries themselves get 63 of 100 on raw records.
+
+It is one run of one small model on synthetic data. [`eval/README.md`](eval/README.md) has the method, the scoring rules, the limits, and the steps to rerun it.
+
 ## Config
 
 Edit **config.py** to change:
