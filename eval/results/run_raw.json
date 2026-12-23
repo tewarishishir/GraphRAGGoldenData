@@ -1,0 +1,7360 @@
+{
+  "graph": {
+    "Company": 50,
+    "Project": 150,
+    "Contact": 400,
+    "PARTICIPATES_IN": 150,
+    "EMPLOYS": 400
+  },
+  "results": {
+    "SH-01": {
+      "gold": {
+        "columns": [
+          "city"
+        ],
+        "rows": [
+          [
+            "Columbus"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.city"
+        ],
+        "rows": [
+          [
+            "Columbus"
+          ],
+          [
+            "Columbus"
+          ]
+        ]
+      }
+    },
+    "SH-02": {
+      "gold": {
+        "columns": [
+          "city"
+        ],
+        "rows": [
+          [
+            "Minneapolis"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.city"
+        ],
+        "rows": [
+          [
+            "Minneapolis"
+          ],
+          [
+            "Minneapolis"
+          ],
+          [
+            "Minneapolis"
+          ],
+          [
+            "Minneapolis"
+          ],
+          [
+            "Minneapolis"
+          ],
+          [
+            "Minneapolis"
+          ],
+          [
+            "Minneapolis"
+          ]
+        ]
+      }
+    },
+    "SH-03": {
+      "gold": {
+        "columns": [
+          "city"
+        ],
+        "rows": [
+          [
+            "Austin"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.city"
+        ],
+        "rows": []
+      }
+    },
+    "SH-04": {
+      "gold": {
+        "columns": [
+          "website"
+        ],
+        "rows": [
+          [
+            "https://www.unitybuilders.example"
+          ],
+          [
+            "https://www.unitybuilders.example"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.website"
+        ],
+        "rows": [
+          [
+            "https://www.unitybuilders.example"
+          ],
+          [
+            "https://www.unitybuilders.example"
+          ],
+          [
+            "https://www.unitybuilders.example"
+          ],
+          [
+            "https://www.unitybuilders.example"
+          ]
+        ]
+      }
+    },
+    "SH-05": {
+      "gold": {
+        "columns": [
+          "website"
+        ],
+        "rows": [
+          [
+            "https://www.summitconcrete.example"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.website"
+        ],
+        "rows": [
+          [
+            "https://www.summitconcrete.example"
+          ],
+          [
+            "https://www.summitconcrete.example"
+          ],
+          [
+            "https://www.summitconcrete.example"
+          ],
+          [
+            "https://www.summitconcrete.example"
+          ],
+          [
+            "https://www.summitconcrete.example"
+          ],
+          [
+            "https://www.summitconcrete.example"
+          ],
+          [
+            "https://www.summitconcrete.example"
+          ],
+          [
+            "https://www.summitconcrete.example"
+          ],
+          [
+            "https://www.summitconcrete.example"
+          ]
+        ]
+      }
+    },
+    "SH-06": {
+      "gold": {
+        "columns": [
+          "website"
+        ],
+        "rows": [
+          [
+            "https://www.granitesteelworks.example"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.website"
+        ],
+        "rows": [
+          [
+            "https://www.granitesteelworks.example"
+          ]
+        ]
+      }
+    },
+    "SH-07": {
+      "gold": {
+        "columns": [
+          "job_title"
+        ],
+        "rows": [
+          [
+            "Project Engineer"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "p.job_title"
+        ],
+        "rows": [
+          [
+            null
+          ]
+        ]
+      }
+    },
+    "SH-08": {
+      "gold": {
+        "columns": [
+          "job_title"
+        ],
+        "rows": [
+          [
+            "Estimator"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "p.job_title"
+        ],
+        "rows": [
+          [
+            null
+          ]
+        ]
+      }
+    },
+    "SH-09": {
+      "gold": {
+        "columns": [
+          "job_title"
+        ],
+        "rows": [
+          [
+            "Field Engineer"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "p.job_title"
+        ],
+        "rows": []
+      }
+    },
+    "SH-10": {
+      "gold": {
+        "columns": [
+          "email"
+        ],
+        "rows": [
+          [
+            "jordan.nguyen47@example.com"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.email"
+        ],
+        "rows": [
+          [
+            "jordan.nguyen47@example.com"
+          ]
+        ]
+      }
+    },
+    "SH-11": {
+      "gold": {
+        "columns": [
+          "email"
+        ],
+        "rows": [
+          [
+            "casey.novak33@example.com"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.email"
+        ],
+        "rows": [
+          [
+            "casey.novak33@example.com"
+          ]
+        ]
+      }
+    },
+    "SH-12": {
+      "gold": {
+        "columns": [
+          "email"
+        ],
+        "rows": [
+          [
+            "hayden.garcia5@example.com"
+          ]
+        ]
+      },
+      "generated": {
+        "error": "CypherSyntaxError: {neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: Invalid input 'RETURN': expected a graph pattern (line 3, column 1 (offset: 88))\n\"RETURN c.email\"\n ^} {gql_status: 42001} {gql_status_description: error: syntax error or access rule violation - invalid syntax}"
+      }
+    },
+    "SH-13": {
+      "gold": {
+        "columns": [
+          "stage"
+        ],
+        "rows": [
+          [
+            "Warranty"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "p.stage"
+        ],
+        "rows": [
+          [
+            "Warranty"
+          ]
+        ]
+      }
+    },
+    "SH-14": {
+      "gold": {
+        "columns": [
+          "stage"
+        ],
+        "rows": [
+          [
+            "Pre-Construction"
+          ],
+          [
+            "Warranty"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "p.stage"
+        ],
+        "rows": [
+          [
+            "Pre-Construction"
+          ],
+          [
+            "Warranty"
+          ]
+        ]
+      }
+    },
+    "SH-15": {
+      "gold": {
+        "columns": [
+          "stage"
+        ],
+        "rows": [
+          [
+            "Warranty"
+          ],
+          [
+            "Bidding"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "p.stage"
+        ],
+        "rows": [
+          [
+            "Warranty"
+          ],
+          [
+            "Bidding"
+          ]
+        ]
+      }
+    },
+    "SH-16": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Minneapolis Distribution Center Phase 1"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name"
+        ],
+        "rows": [
+          [
+            "Minneapolis Distribution Center Phase 1"
+          ]
+        ]
+      }
+    },
+    "SH-17": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Tampa Elementary School Phase 2"
+          ],
+          [
+            "Tampa Library Renovation"
+          ],
+          [
+            "Charlotte Elementary School Phase 2"
+          ],
+          [
+            "Charlotte Data Center"
+          ],
+          [
+            "Nashville Retail Center Phase 1"
+          ],
+          [
+            "Columbus Parking Structure Phase 1"
+          ],
+          [
+            "Charlotte Mixed-Use Tower Phase 2"
+          ],
+          [
+            "Phoenix Mixed-Use Tower Phase 1"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name"
+        ],
+        "rows": [
+          [
+            "Tampa Elementary School Phase 2"
+          ],
+          [
+            "Tampa Library Renovation"
+          ],
+          [
+            "Charlotte Elementary School Phase 2"
+          ],
+          [
+            "Charlotte Data Center"
+          ],
+          [
+            "Nashville Retail Center Phase 1"
+          ],
+          [
+            "Columbus Parking Structure Phase 1"
+          ],
+          [
+            "Charlotte Mixed-Use Tower Phase 2"
+          ],
+          [
+            "Tampa Elementary School Phase 2"
+          ],
+          [
+            "Phoenix Mixed-Use Tower Phase 1"
+          ]
+        ]
+      }
+    },
+    "SH-18": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Seattle Library Renovation Phase 1"
+          ],
+          [
+            "Charlotte Bridge Rehabilitation"
+          ],
+          [
+            "Atlanta Elementary School Phase 1"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name"
+        ],
+        "rows": [
+          [
+            "Seattle Library Renovation Phase 1"
+          ],
+          [
+            "Charlotte Bridge Rehabilitation"
+          ],
+          [
+            "Atlanta Elementary School Phase 1"
+          ]
+        ]
+      }
+    },
+    "SH-19": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Reese Abara"
+          ],
+          [
+            "Drew Novak"
+          ],
+          [
+            "Rowan Okafor"
+          ],
+          [
+            "Drew Tanaka"
+          ],
+          [
+            "Cameron Garcia"
+          ],
+          [
+            "Jamie Silva"
+          ],
+          [
+            "Robin Fischer"
+          ],
+          [
+            "Taylor Brennan"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "contacts"
+        ],
+        "rows": [
+          [
+            [
+              "Reese Abara",
+              "Drew Novak",
+              "Rowan Okafor",
+              "Drew Tanaka",
+              "Cameron Garcia",
+              "Jamie Silva",
+              "Robin Fischer",
+              "Taylor Brennan"
+            ]
+          ]
+        ]
+      }
+    },
+    "SH-20": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Hayden Haddad"
+          ],
+          [
+            "Taylor Okafor"
+          ],
+          [
+            "Skyler Mendez"
+          ],
+          [
+            "Alex Mendez"
+          ],
+          [
+            "Morgan Kowalski"
+          ],
+          [
+            "Casey Haddad"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "collect(DISTINCT contact.full_name)"
+        ],
+        "rows": [
+          [
+            [
+              "Hayden Haddad",
+              "Taylor Okafor",
+              "Skyler Mendez",
+              "Alex Mendez",
+              "Morgan Kowalski",
+              "Casey Haddad"
+            ]
+          ]
+        ]
+      }
+    },
+    "SH-21": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Timberline Mechanical Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id"
+        ],
+        "rows": [
+          [
+            "Timberline Mechanical Co",
+            "CMP-100047"
+          ]
+        ]
+      }
+    },
+    "SH-22": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Pioneer Construction"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id"
+        ],
+        "rows": [
+          [
+            "Pioneer Construction",
+            "CMP-100001"
+          ]
+        ]
+      }
+    },
+    "SH-23": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Evergreen Builders Ltd"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id"
+        ],
+        "rows": [
+          [
+            "Evergreen Builders Ltd",
+            "CMP-100037"
+          ]
+        ]
+      }
+    },
+    "SH-24": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.name"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc"
+          ]
+        ]
+      }
+    },
+    "SH-25": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.name"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc"
+          ]
+        ]
+      }
+    },
+    "MH-01": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Portland Hospital Expansion"
+          ],
+          [
+            "Minneapolis Library Renovation"
+          ],
+          [
+            "Boston Parking Structure Phase 3"
+          ],
+          [
+            "Austin Retail Center Phase 3"
+          ],
+          [
+            "Charlotte Parking Structure Phase 1"
+          ],
+          [
+            "Charlotte Medical Office Building"
+          ],
+          [
+            "San Diego Mixed-Use Tower Phase 1"
+          ],
+          [
+            "Denver Library Renovation"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            [
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200082",
+                "is_active": "true",
+                "stage": "Pre-Construction",
+                "estimated_value_usd": "13800000",
+                "name": "Portland Hospital Expansion"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200088",
+                "is_active": "true",
+                "stage": "Post-Construction",
+                "estimated_value_usd": "7800000",
+                "name": "Minneapolis Library Renovation"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200090",
+                "is_active": "true",
+                "stage": "Bidding",
+                "estimated_value_usd": "3500000",
+                "name": "Boston Parking Structure Phase 3"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200100",
+                "is_active": "true",
+                "stage": "Pre-Construction",
+                "estimated_value_usd": "500000",
+                "name": "Austin Retail Center Phase 3"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200104",
+                "is_active": "true",
+                "stage": "Warranty",
+                "estimated_value_usd": "22200000",
+                "name": "Charlotte Parking Structure Phase 1"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200128",
+                "is_active": "true",
+                "stage": "Course of Construction",
+                "estimated_value_usd": "20000000",
+                "name": "Charlotte Medical Office Building"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200000",
+                "is_active": "true",
+                "stage": "Warranty",
+                "estimated_value_usd": "21200000",
+                "name": "San Diego Mixed-Use Tower Phase 1"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200005",
+                "is_active": "true",
+                "stage": "Post-Construction",
+                "estimated_value_usd": "11900000",
+                "name": "Denver Library Renovation"
+              }
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-02": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Chicago Medical Office Building Phase 2"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            [
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200037",
+                "is_active": "true",
+                "stage": "Pre-Construction",
+                "estimated_value_usd": "8000000",
+                "name": "Chicago Medical Office Building Phase 2"
+              }
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-03": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": []
+      },
+      "generated": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            []
+          ]
+        ]
+      }
+    },
+    "MH-04": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Seattle Data Center Phase 3"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            [
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200130",
+                "is_active": "true",
+                "stage": "Bidding",
+                "estimated_value_usd": "24300000",
+                "name": "Seattle Data Center Phase 3"
+              }
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-05": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Denver Hospital Expansion"
+          ],
+          [
+            "San Diego Water Treatment Plant Phase 3"
+          ],
+          [
+            "Chicago Apartment Complex Phase 2"
+          ],
+          [
+            "Denver Hospital Expansion Phase 3"
+          ],
+          [
+            "Tampa Mixed-Use Tower Phase 2"
+          ],
+          [
+            "Charlotte Parking Structure Phase 2"
+          ],
+          [
+            "Charlotte Hospital Expansion"
+          ],
+          [
+            "Seattle Library Renovation"
+          ],
+          [
+            "Tampa Library Renovation"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            [
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200063",
+                "is_active": "true",
+                "stage": "Bidding",
+                "estimated_value_usd": "11700000",
+                "name": "Denver Hospital Expansion"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200075",
+                "is_active": "false",
+                "stage": "Pre-Construction",
+                "estimated_value_usd": "2600000",
+                "name": "San Diego Water Treatment Plant Phase 3"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200089",
+                "is_active": "false",
+                "stage": "Warranty",
+                "estimated_value_usd": "8200000",
+                "name": "Chicago Apartment Complex Phase 2"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200093",
+                "is_active": "true",
+                "stage": "Course of Construction",
+                "estimated_value_usd": "23500000",
+                "name": "Denver Hospital Expansion Phase 3"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200116",
+                "is_active": "true",
+                "stage": "Post-Construction",
+                "estimated_value_usd": "4300000",
+                "name": "Tampa Mixed-Use Tower Phase 2"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200120",
+                "is_active": "false",
+                "stage": "Pre-Construction",
+                "estimated_value_usd": "8300000",
+                "name": "Charlotte Parking Structure Phase 2"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200129",
+                "is_active": "true",
+                "stage": "Bidding",
+                "estimated_value_usd": "22800000",
+                "name": "Charlotte Hospital Expansion"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200131",
+                "is_active": "true",
+                "stage": "Post-Construction",
+                "estimated_value_usd": "8400000",
+                "name": "Seattle Library Renovation"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200001",
+                "is_active": "true",
+                "stage": "Pre-Construction",
+                "estimated_value_usd": "22800000",
+                "name": "Denver Hospital Expansion"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200003",
+                "is_active": "true",
+                "stage": "Pre-Construction",
+                "estimated_value_usd": "11700000",
+                "name": "Denver Hospital Expansion"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200010",
+                "is_active": "true",
+                "stage": "Bidding",
+                "estimated_value_usd": "19200000",
+                "name": "Denver Hospital Expansion"
+              },
+              {
+                "_labels": [
+                  "Project"
+                ],
+                "golden_project_id": "PRJ-200035",
+                "is_active": "true",
+                "stage": "Pre-Construction",
+                "estimated_value_usd": "18700000",
+                "name": "Tampa Library Renovation"
+              }
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-06": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Reese Okafor"
+          ],
+          [
+            "Logan Chen"
+          ],
+          [
+            "Reese Tanaka"
+          ],
+          [
+            "Robin Lindqvist"
+          ],
+          [
+            "Emerson Moreau"
+          ],
+          [
+            "Skyler Patel"
+          ],
+          [
+            "Reese Novak"
+          ],
+          [
+            "Riley Okafor"
+          ],
+          [
+            "Robin Silva"
+          ],
+          [
+            "Hayden Okafor"
+          ],
+          [
+            "Avery Okafor"
+          ],
+          [
+            "Drew Haddad"
+          ],
+          [
+            "Morgan Brennan"
+          ],
+          [
+            "Parker Okafor"
+          ],
+          [
+            "Jamie Novak"
+          ],
+          [
+            "Emerson Novak"
+          ],
+          [
+            "Hayden Iyer"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "contacts"
+        ],
+        "rows": [
+          [
+            [
+              "Reese Okafor",
+              "Logan Chen",
+              "Reese Tanaka",
+              "Robin Lindqvist",
+              "Emerson Moreau",
+              "Skyler Patel",
+              "Reese Novak",
+              "Riley Okafor",
+              "Robin Silva",
+              "Hayden Okafor",
+              "Avery Okafor",
+              "Drew Haddad",
+              "Morgan Brennan",
+              "Parker Okafor",
+              "Jamie Novak",
+              "Emerson Novak",
+              "Hayden Iyer"
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-07": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Drew Okafor"
+          ],
+          [
+            "Skyler Schmidt"
+          ],
+          [
+            "Emerson Fischer"
+          ],
+          [
+            "Jamie Moreau"
+          ],
+          [
+            "Logan Abara"
+          ],
+          [
+            "Hayden Okafor"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "contacts"
+        ],
+        "rows": [
+          [
+            [
+              "Drew Okafor",
+              "Skyler Schmidt",
+              "Emerson Fischer",
+              "Jamie Moreau",
+              "Logan Abara",
+              "Hayden Okafor"
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-08": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Skyler Chen"
+          ],
+          [
+            "Hayden Kowalski"
+          ],
+          [
+            "Jamie Larsen"
+          ],
+          [
+            "Skyler Larsen"
+          ],
+          [
+            "Cameron Nguyen"
+          ],
+          [
+            "Riley Brennan"
+          ],
+          [
+            "Drew Schmidt"
+          ],
+          [
+            "Parker Nguyen"
+          ],
+          [
+            "Jordan Lindqvist"
+          ],
+          [
+            "Hayden Iyer"
+          ],
+          [
+            "Reese Garcia"
+          ],
+          [
+            "Casey Brennan"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "contacts"
+        ],
+        "rows": [
+          [
+            [
+              "Skyler Chen",
+              "Hayden Kowalski",
+              "Jamie Larsen",
+              "Skyler Larsen",
+              "Cameron Nguyen",
+              "Riley Brennan",
+              "Drew Schmidt",
+              "Parker Nguyen",
+              "Jordan Lindqvist",
+              "Hayden Iyer",
+              "Reese Garcia",
+              "Casey Brennan"
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-09": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Drew Garcia"
+          ],
+          [
+            "Taylor Kowalski"
+          ],
+          [
+            "Riley Mendez"
+          ],
+          [
+            "Rowan Nguyen"
+          ],
+          [
+            "Robin Brennan"
+          ],
+          [
+            "Jordan Mendez"
+          ],
+          [
+            "Reese Brennan"
+          ],
+          [
+            "Drew Iyer"
+          ],
+          [
+            "Sam Iyer"
+          ],
+          [
+            "Jamie Abara"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "contacts"
+        ],
+        "rows": [
+          [
+            [
+              "Drew Garcia",
+              "Taylor Kowalski",
+              "Riley Mendez",
+              "Rowan Nguyen",
+              "Robin Brennan",
+              "Jordan Mendez",
+              "Reese Brennan",
+              "Drew Iyer",
+              "Sam Iyer",
+              "Jamie Abara"
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-10": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Rowan Novak"
+          ],
+          [
+            "Drew Lindqvist"
+          ],
+          [
+            "Skyler Silva"
+          ],
+          [
+            "Jamie Patel"
+          ],
+          [
+            "Parker Mendez"
+          ],
+          [
+            "Sam Abara"
+          ],
+          [
+            "Casey Fischer"
+          ],
+          [
+            "Jordan Schmidt"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "contacts"
+        ],
+        "rows": [
+          [
+            [
+              "Rowan Novak",
+              "Drew Lindqvist",
+              "Skyler Silva",
+              "Jamie Patel",
+              "Parker Mendez",
+              "Sam Abara",
+              "Casey Fischer",
+              "Jordan Schmidt"
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-11": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Unity Engineering LLC"
+          ],
+          [
+            "UNITY ENGINEERING"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "p.is_active"
+        ],
+        "rows": [
+          [
+            "Unity Engineering LLC",
+            "CMP-100032",
+            "true"
+          ],
+          [
+            "UNITY ENGINEERING",
+            "CMP-100033",
+            "true"
+          ],
+          [
+            "UNITY ENGINEERING",
+            "CMP-100033",
+            "true"
+          ]
+        ]
+      }
+    },
+    "MH-12": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Pinnacle Construction Co"
+          ],
+          [
+            "Pinnacle Construction"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "p.is_active"
+        ],
+        "rows": [
+          [
+            "Pinnacle Construction Co",
+            "CMP-100034",
+            "true"
+          ],
+          [
+            "Pinnacle Construction Co",
+            "CMP-100034",
+            "true"
+          ],
+          [
+            "Pinnacle Construction Co",
+            "CMP-100034",
+            "true"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "true"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "true"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "true"
+          ]
+        ]
+      }
+    },
+    "MH-13": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Concrete LLC"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Sterling Contractors Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "p.is_active"
+        ],
+        "rows": [
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            "true"
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            "true"
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            "true"
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            "true"
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            "true"
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            "true"
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            "true"
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            "true"
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            "true"
+          ],
+          [
+            "Sterling Contractors Co",
+            "CMP-100036",
+            "true"
+          ],
+          [
+            "Sterling Contractors Co",
+            "CMP-100036",
+            "true"
+          ]
+        ]
+      }
+    },
+    "MH-14": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ],
+          [
+            "Bluestone Builders Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "p.is_active"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc",
+            "CMP-100044",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100044",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100045",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100045",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100045",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "true"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "true"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "true"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "true"
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            "true"
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            "true"
+          ]
+        ]
+      }
+    },
+    "MH-15": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Seattle Data Center Phase 3"
+          ],
+          [
+            "Tampa Elementary School"
+          ],
+          [
+            "San Diego Mixed-Use Tower"
+          ],
+          [
+            "Portland Library Renovation Phase 2"
+          ],
+          [
+            "Atlanta Bridge Rehabilitation"
+          ],
+          [
+            "Phoenix Bridge Rehabilitation Phase 1"
+          ],
+          [
+            "Columbus Bridge Rehabilitation Phase 2"
+          ],
+          [
+            "San Diego Data Center"
+          ],
+          [
+            "Boston Hospital Expansion"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.estimated_value_usd"
+        ],
+        "rows": [
+          [
+            "Seattle Data Center Phase 3",
+            "24300000"
+          ],
+          [
+            "Tampa Elementary School",
+            "20600000"
+          ],
+          [
+            "San Diego Mixed-Use Tower",
+            "2300000"
+          ],
+          [
+            "Portland Library Renovation Phase 2",
+            "18300000"
+          ],
+          [
+            "Tampa Elementary School",
+            "15400000"
+          ],
+          [
+            "Atlanta Bridge Rehabilitation",
+            "11200000"
+          ],
+          [
+            "Phoenix Bridge Rehabilitation Phase 1",
+            "18400000"
+          ],
+          [
+            "Columbus Bridge Rehabilitation Phase 2",
+            "17700000"
+          ],
+          [
+            "San Diego Data Center",
+            "3300000"
+          ],
+          [
+            "Boston Hospital Expansion",
+            "11800000"
+          ]
+        ]
+      }
+    },
+    "MH-16": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Seattle Library Renovation Phase 1"
+          ],
+          [
+            "Charlotte Bridge Rehabilitation"
+          ],
+          [
+            "Atlanta Elementary School Phase 1"
+          ],
+          [
+            "Atlanta Elementary School"
+          ],
+          [
+            "Seattle Medical Office Building Phase 3"
+          ],
+          [
+            "Phoenix Medical Office Building Phase 1"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.estimated_value_usd"
+        ],
+        "rows": [
+          [
+            "Seattle Library Renovation Phase 1",
+            "22100000"
+          ],
+          [
+            "Charlotte Bridge Rehabilitation",
+            "18000000"
+          ],
+          [
+            "Atlanta Elementary School Phase 1",
+            "6800000"
+          ],
+          [
+            "Atlanta Elementary School",
+            "3800000"
+          ],
+          [
+            "Seattle Medical Office Building Phase 3",
+            "10300000"
+          ],
+          [
+            "Phoenix Medical Office Building Phase 1",
+            "19100000"
+          ]
+        ]
+      }
+    },
+    "MH-17": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Seattle Data Center"
+          ],
+          [
+            "Salt Lake City Parking Structure Phase 3"
+          ],
+          [
+            "Charlotte Distribution Center Phase 1"
+          ],
+          [
+            "San Diego Hospital Expansion Phase 2"
+          ],
+          [
+            "Phoenix Medical Office Building"
+          ],
+          [
+            "San Diego Library Renovation"
+          ],
+          [
+            "Chicago Water Treatment Plant"
+          ],
+          [
+            "Columbus Elementary School"
+          ],
+          [
+            "Seattle Retail Center"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.estimated_value_usd"
+        ],
+        "rows": [
+          [
+            "Seattle Data Center",
+            "16200000"
+          ],
+          [
+            "Salt Lake City Parking Structure Phase 3",
+            "12100000"
+          ],
+          [
+            "Charlotte Distribution Center Phase 1",
+            "23500000"
+          ],
+          [
+            "San Diego Hospital Expansion Phase 2",
+            "2400000"
+          ],
+          [
+            "Phoenix Medical Office Building",
+            "11500000"
+          ],
+          [
+            "San Diego Library Renovation",
+            "7900000"
+          ],
+          [
+            "Chicago Water Treatment Plant",
+            "4900000"
+          ],
+          [
+            "Columbus Elementary School",
+            "17600000"
+          ],
+          [
+            "Seattle Retail Center",
+            "25000000"
+          ]
+        ]
+      }
+    },
+    "MH-18": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Austin Distribution Center"
+          ],
+          [
+            "Columbus Data Center"
+          ],
+          [
+            "Columbus Library Renovation"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.estimated_value_usd"
+        ],
+        "rows": [
+          [
+            "Austin Distribution Center",
+            "2000000"
+          ],
+          [
+            "Columbus Data Center",
+            "3400000"
+          ],
+          [
+            "Columbus Library Renovation",
+            "15300000"
+          ]
+        ]
+      }
+    },
+    "MH-19": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Pinnacle Construction"
+          ],
+          [
+            "Ironwood Mechanical LLC"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "Bluestone Builders Co"
+          ],
+          [
+            "BLUESTONE CONSTRUCTION"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Evergreen Builders Ltd"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "project_name"
+        ],
+        "rows": [
+          [
+            "BLUESTONE CONSTRUCTION",
+            "CMP-100025",
+            "Minneapolis Library Renovation"
+          ],
+          [
+            "BLUESTONE CONSTRUCTION",
+            "CMP-100025",
+            "Minneapolis Library Renovation"
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            "Nashville Apartment Complex"
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            "Nashville Apartment Complex"
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            "Seattle Mixed-Use Tower Phase 3"
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            "Seattle Mixed-Use Tower Phase 3"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Tampa Mixed-Use Tower Phase 2"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Seattle Library Renovation"
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            "Minneapolis Library Renovation"
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            "Minneapolis Library Renovation"
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            "Denver Library Renovation"
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            "Denver Library Renovation"
+          ],
+          [
+            "Cobalt Structures Ltd",
+            "CMP-100019",
+            "Austin Mixed-Use Tower"
+          ],
+          [
+            "Evergreen Builders Ltd",
+            "CMP-100037",
+            "Portland Distribution Center Phase 1"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            "Columbus Bridge Rehabilitation Phase 2"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            "Charlotte Parking Structure"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            "San Diego Mixed-Use Tower"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            "Portland Library Renovation Phase 2"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100016",
+            "Atlanta Bridge Rehabilitation"
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100010",
+            "Minneapolis Water Treatment Plant"
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100011",
+            "Columbus Hospital Expansion Phase 3"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "Nashville Mixed-Use Tower"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "Atlanta Hospital Expansion Phase 3"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Nashville Library Renovation"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Phoenix Medical Office Building Phase 1"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Seattle Distribution Center"
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100003",
+            "Austin Apartment Complex"
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100007",
+            "Phoenix Medical Office Building"
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100007",
+            "Phoenix Medical Office Building"
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100007",
+            "Phoenix Medical Office Building"
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100007",
+            "Phoenix Medical Office Building"
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100006",
+            "Seattle Data Center"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Phoenix Mixed-Use Tower Phase 3"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Portland Medical Office Building Phase 2"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Denver Apartment Complex"
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            "Phoenix Medical Office Building Phase 1"
+          ]
+        ]
+      }
+    },
+    "MH-20": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Pinnacle Construction"
+          ],
+          [
+            "Pinnacle Construction Co"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Sterling Partners Inc"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Ironwood Concrete Co"
+          ],
+          [
+            "Unity Electric Inc"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "project_name"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Charlotte Mixed-Use Tower"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Atlanta Elementary School"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Atlanta Elementary School"
+          ],
+          [
+            "Pinnacle Construction Co",
+            "CMP-100034",
+            "Seattle Library Renovation Phase 1"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            "Tampa Elementary School"
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            "San Diego Parking Structure Phase 2"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Denver Hospital Expansion"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Denver Hospital Expansion"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Seattle Medical Office Building Phase 3"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Seattle Medical Office Building Phase 3"
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            "Charlotte Data Center"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Tampa Retail Center Phase 2"
+          ],
+          [
+            "Bluestone Development",
+            "CMP-100009",
+            "Chicago Water Treatment Plant"
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            "Boston Parking Structure Phase 3"
+          ],
+          [
+            "Bluestone Construction Inc",
+            "CMP-100023",
+            "Salt Lake City Water Treatment Plant"
+          ],
+          [
+            "Bluestone Development Co",
+            "CMP-100008",
+            "Charlotte Library Renovation Phase 2"
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            "Salt Lake City Parking Structure Phase 3"
+          ],
+          [
+            "Crescent Builders LLC",
+            "CMP-100005",
+            "Seattle Retail Center Phase 2"
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            "Salt Lake City Distribution Center"
+          ],
+          [
+            "Crescent Builders LLC",
+            "CMP-100005",
+            "Phoenix Apartment Complex Phase 3"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Charlotte Hospital Expansion"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Charlotte Hospital Expansion"
+          ],
+          [
+            "Ironwood Concrete Co",
+            "CMP-100002",
+            "Seattle Data Center Phase 3"
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            "San Diego Parking Structure Phase 2"
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            "Charlotte Mixed-Use Tower Phase 2"
+          ],
+          [
+            "Granite Steel Works LLC",
+            "CMP-100013",
+            "Minneapolis Distribution Center Phase 1"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Denver Hospital Expansion"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Denver Hospital Expansion"
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            "Charlotte Library Renovation Phase 1"
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            "San Diego Parking Structure Phase 2"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100045",
+            "Denver Mixed-Use Tower Phase 3"
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            "Tampa Distribution Center Phase 2"
+          ],
+          [
+            "Unity Builders LLC",
+            "CMP-100041",
+            "Charlotte Medical Office Building Phase 3"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Charlotte Retail Center Phase 1"
+          ]
+        ]
+      }
+    },
+    "MH-21": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Pinnacle Construction"
+          ],
+          [
+            "Ironwood Mechanical LLC"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Cobalt Structures Ltd"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "Bluestone Builders Co"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Evergreen Builders Ltd"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "project_name"
+        ],
+        "rows": [
+          [
+            "BLUESTONE CONSTRUCTION",
+            "CMP-100025",
+            "Minneapolis Library Renovation"
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            "Nashville Apartment Complex"
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            "Seattle Mixed-Use Tower Phase 3"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Tampa Mixed-Use Tower Phase 2"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Tampa Mixed-Use Tower Phase 2"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Seattle Library Renovation"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "Seattle Library Renovation"
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            "Minneapolis Library Renovation"
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            "Minneapolis Library Renovation"
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            "Denver Library Renovation"
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            "Denver Library Renovation"
+          ],
+          [
+            "Cobalt Structures Ltd",
+            "CMP-100019",
+            "Austin Mixed-Use Tower"
+          ],
+          [
+            "Evergreen Builders Ltd",
+            "CMP-100037",
+            "Portland Distribution Center Phase 1"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            "Columbus Bridge Rehabilitation Phase 2"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            "Charlotte Parking Structure"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            "San Diego Mixed-Use Tower"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            "Portland Library Renovation Phase 2"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100016",
+            "Atlanta Bridge Rehabilitation"
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100010",
+            "Minneapolis Water Treatment Plant"
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100010",
+            "Minneapolis Water Treatment Plant"
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100011",
+            "Columbus Hospital Expansion Phase 3"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "Nashville Mixed-Use Tower"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "Nashville Mixed-Use Tower"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "Atlanta Hospital Expansion Phase 3"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "Atlanta Hospital Expansion Phase 3"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Nashville Library Renovation"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Phoenix Medical Office Building Phase 1"
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            "Seattle Distribution Center"
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100003",
+            "Austin Apartment Complex"
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100007",
+            "Phoenix Medical Office Building"
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100006",
+            "Seattle Data Center"
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100006",
+            "Seattle Data Center"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Phoenix Mixed-Use Tower Phase 3"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Phoenix Mixed-Use Tower Phase 3"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Portland Medical Office Building Phase 2"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Portland Medical Office Building Phase 2"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Denver Apartment Complex"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "Denver Apartment Complex"
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            "Phoenix Medical Office Building Phase 1"
+          ]
+        ]
+      }
+    },
+    "MH-22": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Concrete LLC"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Bluestone Development"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "Sterling Partners Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Frontier Steel Works Inc"
+          ],
+          [
+            "Unity Engineering LLC"
+          ],
+          [
+            "Sterling Contractors Co"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Unity Builders LLC"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Crescent Builders LLC"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "contacts"
+        ],
+        "rows": [
+          [
+            "Cobalt Structures",
+            "CMP-100021",
+            []
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            [
+              "Riley Brennan"
+            ]
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100044",
+            []
+          ],
+          [
+            "UNITY ENGINEERING",
+            "CMP-100033",
+            []
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            [
+              "Hayden Okafor"
+            ]
+          ],
+          [
+            "Bluestone Development",
+            "CMP-100009",
+            [
+              "Casey Abara"
+            ]
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            [
+              "Avery Okafor"
+            ]
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            [
+              "Logan Iyer",
+              "Jamie Novak"
+            ]
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100003",
+            []
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            [
+              "Sam Iyer"
+            ]
+          ],
+          [
+            "Frontier Steel Works Inc",
+            "CMP-100026",
+            [
+              "Emerson Abara"
+            ]
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100010",
+            []
+          ],
+          [
+            "Unity Engineering LLC",
+            "CMP-100032",
+            [
+              "Taylor Haddad"
+            ]
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100045",
+            []
+          ],
+          [
+            "Sterling Contractors Co",
+            "CMP-100036",
+            [
+              "Rowan Patel"
+            ]
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100006",
+            [
+              "Avery Rivera",
+              "Morgan Patel"
+            ]
+          ],
+          [
+            "Unity Builders LLC",
+            "CMP-100040",
+            [
+              "Riley Garcia",
+              "Robin Novak"
+            ]
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            [
+              "Rowan Haddad",
+              "Jamie Brennan"
+            ]
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            []
+          ],
+          [
+            "Crescent Builders LLC",
+            "CMP-100005",
+            [
+              "Sam Lindqvist"
+            ]
+          ]
+        ]
+      }
+    },
+    "MH-23": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Skyler Larsen"
+          ],
+          [
+            "Drew Schmidt"
+          ],
+          [
+            "Reese Garcia"
+          ],
+          [
+            "Sam Fischer"
+          ],
+          [
+            "Logan Okafor"
+          ],
+          [
+            "Sam Haddad"
+          ],
+          [
+            "Logan Fischer"
+          ],
+          [
+            "Reese Rivera"
+          ],
+          [
+            "Drew Haddad"
+          ],
+          [
+            "Drew Novak"
+          ],
+          [
+            "Jamie Moreau"
+          ],
+          [
+            "Rowan Garcia"
+          ],
+          [
+            "Jordan Mendez"
+          ],
+          [
+            "Quinn Lindqvist"
+          ],
+          [
+            "Alex Novak"
+          ],
+          [
+            "Jordan Silva"
+          ],
+          [
+            "Sam Novak"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "contact.full_name"
+        ],
+        "rows": [
+          [
+            "Bluestone Builders Co",
+            "Skyler Larsen"
+          ],
+          [
+            "Bluestone Builders Co",
+            "Drew Schmidt"
+          ],
+          [
+            "Bluestone Builders Co",
+            "Reese Garcia"
+          ],
+          [
+            "BLUESTONE CONSTRUCTION",
+            "Sam Fischer"
+          ],
+          [
+            "Summit Partners LLC",
+            "Logan Okafor"
+          ],
+          [
+            "Sterling Partners Inc",
+            "Sam Haddad"
+          ],
+          [
+            "Unity Electric Inc",
+            "Logan Fischer"
+          ],
+          [
+            "UNITY ENGINEERING",
+            "Reese Rivera"
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "Drew Haddad"
+          ],
+          [
+            "Pinnacle Construction Co",
+            "Drew Novak"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Jamie Moreau"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Reese Garcia"
+          ],
+          [
+            "Sterling Partners Inc",
+            "Sam Haddad"
+          ],
+          [
+            "Timberline Group LLC",
+            "Rowan Garcia"
+          ],
+          [
+            "Timberline Group LLC",
+            "Jordan Mendez"
+          ],
+          [
+            "Pinnacle Construction Co",
+            "Drew Novak"
+          ],
+          [
+            "Pinnacle Construction",
+            "Quinn Lindqvist"
+          ],
+          [
+            "Pinnacle Construction",
+            "Alex Novak"
+          ],
+          [
+            "Unity Electric Inc",
+            "Jordan Silva"
+          ],
+          [
+            "Horizon Builders LLC",
+            "Sam Novak"
+          ],
+          [
+            "Pinnacle Construction",
+            "Quinn Lindqvist"
+          ],
+          [
+            "Pinnacle Construction",
+            "Alex Novak"
+          ]
+        ]
+      }
+    },
+    "MH-24": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Taylor Patel"
+          ],
+          [
+            "Casey Kowalski"
+          ],
+          [
+            "Hayden Fischer"
+          ],
+          [
+            "Jamie Rivera"
+          ],
+          [
+            "Drew Schmidt"
+          ],
+          [
+            "Casey Moreau"
+          ],
+          [
+            "Quinn Mendez"
+          ],
+          [
+            "Logan Chen"
+          ],
+          [
+            "Robin Lindqvist"
+          ],
+          [
+            "Skyler Rivera"
+          ],
+          [
+            "Riley Nguyen"
+          ],
+          [
+            "Emerson Garcia"
+          ],
+          [
+            "Rowan Novak"
+          ],
+          [
+            "Rowan Abara"
+          ],
+          [
+            "Morgan Patel"
+          ],
+          [
+            "Rowan Nguyen"
+          ],
+          [
+            "Sam Iyer"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "contact.full_name"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc",
+            "Taylor Patel"
+          ],
+          [
+            "Unity Electric Inc",
+            "Casey Kowalski"
+          ],
+          [
+            "Pinnacle Construction",
+            "Hayden Fischer"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Jamie Rivera"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Drew Schmidt"
+          ],
+          [
+            "Pinnacle Construction",
+            "Hayden Fischer"
+          ],
+          [
+            "Summit Concrete LLC",
+            "Casey Moreau"
+          ],
+          [
+            "Unity Electric Inc",
+            "Taylor Patel"
+          ],
+          [
+            "Unity Electric Inc",
+            "Casey Kowalski"
+          ],
+          [
+            "Bluestone Development",
+            "Quinn Mendez"
+          ],
+          [
+            "Cobalt Structures",
+            "Logan Chen"
+          ],
+          [
+            "Cobalt Structures",
+            "Robin Lindqvist"
+          ],
+          [
+            "Bluestone Development Co",
+            "Skyler Rivera"
+          ],
+          [
+            "Summit Partners LLC",
+            "Riley Nguyen"
+          ],
+          [
+            "Summit Partners LLC",
+            "Emerson Garcia"
+          ],
+          [
+            "Summit Partners LLC",
+            "Riley Nguyen"
+          ],
+          [
+            "Summit Partners LLC",
+            "Emerson Garcia"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Jamie Rivera"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Drew Schmidt"
+          ],
+          [
+            "Ironwood Concrete Co",
+            "Rowan Novak"
+          ],
+          [
+            "Summit Concrete LLC",
+            "Casey Moreau"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Jamie Rivera"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Drew Schmidt"
+          ],
+          [
+            "Unity Electric Inc",
+            "Rowan Abara"
+          ],
+          [
+            "Unity Electric Inc",
+            "Morgan Patel"
+          ],
+          [
+            "Unity Builders LLC",
+            "Rowan Nguyen"
+          ],
+          [
+            "Unity Builders LLC",
+            "Sam Iyer"
+          ],
+          [
+            "Unity Electric Inc",
+            "Taylor Patel"
+          ],
+          [
+            "Unity Electric Inc",
+            "Casey Kowalski"
+          ]
+        ]
+      }
+    },
+    "MH-25": {
+      "gold": {
+        "columns": [
+          "contact"
+        ],
+        "rows": [
+          [
+            "Drew Garcia"
+          ],
+          [
+            "Alex Kowalski"
+          ],
+          [
+            "Logan Okafor"
+          ],
+          [
+            "Jamie Moreau"
+          ],
+          [
+            "Reese Garcia"
+          ],
+          [
+            "Reese Rivera"
+          ],
+          [
+            "Quinn Lindqvist"
+          ],
+          [
+            "Alex Novak"
+          ],
+          [
+            "Jordan Silva"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "contact.full_name"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC",
+            "Drew Garcia"
+          ],
+          [
+            "Ironwood Mechanical",
+            "Alex Kowalski"
+          ],
+          [
+            "Summit Partners LLC",
+            "Logan Okafor"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Jamie Moreau"
+          ],
+          [
+            "Bluestone Group Inc",
+            "Reese Garcia"
+          ],
+          [
+            "Summit Partners LLC",
+            "Drew Garcia"
+          ],
+          [
+            "UNITY ENGINEERING",
+            "Reese Rivera"
+          ],
+          [
+            "Pinnacle Construction",
+            "Quinn Lindqvist"
+          ],
+          [
+            "Pinnacle Construction",
+            "Alex Novak"
+          ],
+          [
+            "Ironwood Mechanical",
+            "Alex Kowalski"
+          ],
+          [
+            "Unity Electric Inc",
+            "Jordan Silva"
+          ]
+        ]
+      }
+    },
+    "AG-01": {
+      "gold": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            1
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_count"
+        ],
+        "rows": [
+          [
+            1
+          ]
+        ]
+      }
+    },
+    "AG-02": {
+      "gold": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            2
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_count"
+        ],
+        "rows": [
+          [
+            2
+          ]
+        ]
+      }
+    },
+    "AG-03": {
+      "gold": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            7
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_count"
+        ],
+        "rows": [
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    },
+    "AG-04": {
+      "gold": {
+        "columns": [
+          "contacts"
+        ],
+        "rows": [
+          [
+            12
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "count(contact)"
+        ],
+        "rows": [
+          [
+            12
+          ]
+        ]
+      }
+    },
+    "AG-05": {
+      "gold": {
+        "columns": [
+          "contacts"
+        ],
+        "rows": [
+          [
+            10
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "count(contact)"
+        ],
+        "rows": [
+          [
+            10
+          ]
+        ]
+      }
+    },
+    "AG-06": {
+      "gold": {
+        "columns": [
+          "contacts"
+        ],
+        "rows": [
+          [
+            16
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "count(contact)"
+        ],
+        "rows": [
+          [
+            16
+          ]
+        ]
+      }
+    },
+    "AG-07": {
+      "gold": {
+        "columns": [
+          "companies"
+        ],
+        "rows": [
+          [
+            2
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "count(*)"
+        ],
+        "rows": [
+          [
+            2
+          ]
+        ]
+      }
+    },
+    "AG-08": {
+      "gold": {
+        "columns": [
+          "companies"
+        ],
+        "rows": [
+          [
+            3
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "count(*)"
+        ],
+        "rows": [
+          [
+            3
+          ]
+        ]
+      }
+    },
+    "AG-09": {
+      "gold": {
+        "columns": [
+          "companies"
+        ],
+        "rows": [
+          [
+            50
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "count(*)"
+        ],
+        "rows": [
+          [
+            50
+          ]
+        ]
+      }
+    },
+    "AG-10": {
+      "gold": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            150
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "count(p)"
+        ],
+        "rows": [
+          [
+            150
+          ]
+        ]
+      }
+    },
+    "AG-11": {
+      "gold": {
+        "columns": [
+          "projects"
+        ],
+        "rows": [
+          [
+            106
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "count(*)"
+        ],
+        "rows": [
+          [
+            106
+          ]
+        ]
+      }
+    },
+    "AG-12": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Crescent Builders LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Bluestone Development"
+          ],
+          [
+            "Ironwood Mechanical LLC"
+          ],
+          [
+            "Ironwood Mechanical LLC"
+          ],
+          [
+            "Ironwood Mechanical"
+          ],
+          [
+            "Summit Concrete LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "BLUESTONE CONSTRUCTION"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "UNITY ENGINEERING"
+          ],
+          [
+            "Pinnacle Construction Co"
+          ],
+          [
+            "Pinnacle Construction"
+          ],
+          [
+            "Sterling Contractors Co"
+          ],
+          [
+            "Unity Builders LLC"
+          ],
+          [
+            "Unity Builders LLC"
+          ],
+          [
+            "Sterling Partners Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ],
+          [
+            "Bluestone Builders Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "project_count",
+          "contacts"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            16,
+            [
+              "Casey Iyer",
+              "Avery Iyer",
+              "Taylor Patel",
+              "Emerson Abara",
+              "Sam Iyer",
+              "Quinn Brennan",
+              "Hayden Novak",
+              "Casey Kowalski"
+            ]
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            12,
+            [
+              "Hayden Okafor",
+              "Jamie Moreau",
+              "Quinn Lindqvist",
+              "Jamie Rivera",
+              "Drew Schmidt",
+              "Emerson Iyer",
+              "Robin Iyer",
+              "Riley Fischer",
+              "Reese Garcia",
+              "Jamie Novak"
+            ]
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            9,
+            [
+              "Riley Brennan",
+              "Jamie Moreau",
+              "Rowan Silva",
+              "Casey Moreau",
+              "Jamie Garcia"
+            ]
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            8,
+            [
+              "Reese Okafor",
+              "Logan Chen",
+              "Reese Tanaka",
+              "Robin Lindqvist",
+              "Emerson Moreau",
+              "Skyler Patel",
+              "Reese Novak",
+              "Riley Okafor",
+              "Robin Silva",
+              "Hayden Okafor",
+              "Avery Okafor",
+              "Drew Haddad",
+              "Morgan Brennan",
+              "Parker Okafor",
+              "Jamie Novak",
+              "Emerson Novak",
+              "Hayden Iyer"
+            ]
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            8,
+            [
+              "Hayden Fischer",
+              "Parker Lindqvist",
+              "Quinn Lindqvist",
+              "Jordan Silva",
+              "Alex Novak",
+              "Logan Mendez"
+            ]
+          ],
+          [
+            "Crescent Builders LLC",
+            "CMP-100005",
+            7,
+            [
+              "Logan Lindqvist",
+              "Casey Rivera",
+              "Casey Lindqvist",
+              "Alex Rivera",
+              "Reese Mendez",
+              "Sam Lindqvist",
+              "Avery Lindqvist",
+              "Robin Schmidt"
+            ]
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            6,
+            [
+              "Casey Moreau",
+              "Hayden Abara",
+              "Emerson Moreau"
+            ]
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            6,
+            [
+              "Logan Iyer",
+              "Robin Brennan",
+              "Jamie Novak",
+              "Sam Moreau",
+              "Casey Nguyen",
+              "Sam Haddad",
+              "Robin Nguyen"
+            ]
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            5,
+            [
+              "Rowan Haddad",
+              "Riley Nguyen",
+              "Logan Okafor",
+              "Emerson Kowalski",
+              "Avery Brennan",
+              "Emerson Garcia",
+              "Jamie Brennan",
+              "Drew Okafor",
+              "Jamie Novak"
+            ]
+          ],
+          [
+            "Bluestone Development",
+            "CMP-100009",
+            5,
+            [
+              "Casey Abara",
+              "Reese Abara",
+              "Taylor Silva",
+              "Jordan Abara",
+              "Parker Rivera",
+              "Quinn Mendez",
+              "Reese Tanaka"
+            ]
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            5,
+            [
+              "Sam Novak",
+              "Hayden Silva",
+              "Robin Abara"
+            ]
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            5,
+            [
+              "Jordan Mendez",
+              "Cameron Tanaka",
+              "Robin Okafor",
+              "Sam Mendez",
+              "Jamie Moreau",
+              "Robin Novak"
+            ]
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100003",
+            4,
+            [
+              "Riley Abara",
+              "Avery Brennan",
+              "Emerson Silva",
+              "Drew Garcia",
+              "Sam Fischer",
+              "Reese Nguyen",
+              "Taylor Iyer"
+            ]
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100007",
+            4,
+            [
+              "Cameron Haddad",
+              "Robin Lindqvist",
+              "Morgan Mendez",
+              "Avery Lindqvist",
+              "Drew Brennan",
+              "Casey Garcia",
+              "Jamie Mendez",
+              "Casey Iyer",
+              "Casey Rivera"
+            ]
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100045",
+            4,
+            [
+              "Jamie Haddad",
+              "Quinn Novak",
+              "Avery Fischer",
+              "Jordan Silva",
+              "Rowan Abara",
+              "Sam Mendez",
+              "Reese Haddad",
+              "Morgan Patel"
+            ]
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100006",
+            3,
+            [
+              "Rowan Lindqvist",
+              "Avery Rivera",
+              "Logan Fischer",
+              "Morgan Patel",
+              "Rowan Garcia",
+              "Jordan Abara",
+              "Riley Schmidt",
+              "Sam Iyer",
+              "Rowan Larsen",
+              "Jordan Mendez",
+              "Cameron Brennan",
+              "Taylor Mendez",
+              "Riley Garcia"
+            ]
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100010",
+            3,
+            [
+              "Reese Iyer",
+              "Drew Haddad",
+              "Jamie Kowalski",
+              "Casey Schmidt",
+              "Skyler Lindqvist",
+              "Hayden Kowalski",
+              "Hayden Abara",
+              "Logan Schmidt",
+              "Rowan Lindqvist",
+              "Taylor Tanaka",
+              "Rowan Chen",
+              "Hayden Moreau"
+            ]
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100011",
+            3,
+            [
+              "Drew Okafor",
+              "Skyler Schmidt",
+              "Emerson Fischer",
+              "Jamie Moreau",
+              "Logan Abara",
+              "Hayden Okafor"
+            ]
+          ],
+          [
+            "UNITY ENGINEERING",
+            "CMP-100033",
+            3,
+            [
+              "Skyler Rivera",
+              "Sam Novak",
+              "Cameron Lindqvist",
+              "Rowan Novak",
+              "Drew Lindqvist",
+              "Morgan Haddad",
+              "Morgan Okafor",
+              "Taylor Iyer",
+              "Drew Moreau",
+              "Reese Rivera",
+              "Taylor Mendez",
+              "Parker Novak",
+              "Riley Abara"
+            ]
+          ],
+          [
+            "Pinnacle Construction Co",
+            "CMP-100034",
+            3,
+            [
+              "Reese Abara",
+              "Drew Novak",
+              "Rowan Okafor",
+              "Drew Tanaka",
+              "Cameron Garcia",
+              "Jamie Silva",
+              "Robin Fischer",
+              "Taylor Brennan"
+            ]
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100044",
+            3,
+            [
+              "Skyler Nguyen",
+              "Emerson Schmidt",
+              "Taylor Nguyen",
+              "Riley Haddad",
+              "Logan Fischer",
+              "Avery Rivera",
+              "Casey Tanaka"
+            ]
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            3,
+            [
+              "Rowan Tanaka",
+              "Rowan Garcia",
+              "Hayden Silva",
+              "Skyler Nguyen",
+              "Parker Larsen",
+              "Jordan Chen",
+              "Emerson Mendez",
+              "Sam Kowalski",
+              "Skyler Abara"
+            ]
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            3,
+            [
+              "Skyler Chen",
+              "Hayden Kowalski",
+              "Jamie Larsen",
+              "Skyler Larsen",
+              "Cameron Nguyen",
+              "Riley Brennan",
+              "Drew Schmidt",
+              "Parker Nguyen",
+              "Jordan Lindqvist",
+              "Hayden Iyer",
+              "Reese Garcia",
+              "Casey Brennan"
+            ]
+          ],
+          [
+            "Ironwood Mechanical",
+            "CMP-100012",
+            2,
+            [
+              "Robin Novak",
+              "Sam Okafor",
+              "Jamie Patel",
+              "Jordan Rivera",
+              "Reese Moreau",
+              "Alex Kowalski"
+            ]
+          ],
+          [
+            "BLUESTONE CONSTRUCTION",
+            "CMP-100025",
+            2,
+            [
+              "Emerson Moreau",
+              "Alex Kowalski",
+              "Sam Fischer",
+              "Skyler Novak",
+              "Parker Larsen",
+              "Hayden Kowalski",
+              "Jordan Patel",
+              "Avery Lindqvist",
+              "Jamie Larsen"
+            ]
+          ],
+          [
+            "Sterling Contractors Co",
+            "CMP-100036",
+            2,
+            [
+              "Logan Silva",
+              "Alex Haddad",
+              "Avery Okafor",
+              "Casey Moreau",
+              "Rowan Patel",
+              "Riley Moreau",
+              "Parker Okafor"
+            ]
+          ],
+          [
+            "Unity Builders LLC",
+            "CMP-100040",
+            2,
+            [
+              "Reese Silva",
+              "Alex Larsen",
+              "Sam Okafor",
+              "Casey Larsen",
+              "Morgan Brennan",
+              "Riley Garcia",
+              "Robin Novak",
+              "Hayden Garcia",
+              "Avery Patel"
+            ]
+          ],
+          [
+            "Unity Builders LLC",
+            "CMP-100041",
+            2,
+            [
+              "Drew Garcia",
+              "Taylor Kowalski",
+              "Riley Mendez",
+              "Rowan Nguyen",
+              "Robin Brennan",
+              "Jordan Mendez",
+              "Reese Brennan",
+              "Drew Iyer",
+              "Sam Iyer",
+              "Jamie Abara"
+            ]
+          ]
+        ]
+      }
+    },
+    "AG-13": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Crescent Builders LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Bluestone Development"
+          ],
+          [
+            "Ironwood Mechanical LLC"
+          ],
+          [
+            "Ironwood Mechanical LLC"
+          ],
+          [
+            "Summit Concrete LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "UNITY ENGINEERING"
+          ],
+          [
+            "Pinnacle Construction Co"
+          ],
+          [
+            "Pinnacle Construction"
+          ],
+          [
+            "Sterling Partners Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ],
+          [
+            "Bluestone Builders Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "project_count"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC",
+            "CMP-100003",
+            4
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            5
+          ],
+          [
+            "Crescent Builders LLC",
+            "CMP-100005",
+            7
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100006",
+            3
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100007",
+            4
+          ],
+          [
+            "Bluestone Development",
+            "CMP-100009",
+            5
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100010",
+            3
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100011",
+            3
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            9
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            5
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            5
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            12
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            8
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            6
+          ],
+          [
+            "UNITY ENGINEERING",
+            "CMP-100033",
+            3
+          ],
+          [
+            "Pinnacle Construction Co",
+            "CMP-100034",
+            3
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            8
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            6
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100044",
+            3
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100045",
+            4
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            16
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            3
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            3
+          ]
+        ]
+      }
+    },
+    "AG-14": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Crescent Builders LLC"
+          ],
+          [
+            "Bluestone Development"
+          ],
+          [
+            "Summit Concrete LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Pinnacle Construction"
+          ],
+          [
+            "Sterling Partners Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "project_count"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            5
+          ],
+          [
+            "Crescent Builders LLC",
+            "CMP-100005",
+            7
+          ],
+          [
+            "Bluestone Development",
+            "CMP-100009",
+            5
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            9
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            5
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            5
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            12
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            8
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            6
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            8
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            6
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            16
+          ]
+        ]
+      }
+    },
+    "AG-15": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Concrete LLC"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ],
+          [
+            "Pinnacle Construction"
+          ],
+          [
+            "Bluestone Builders Co"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "BLUESTONE CONSTRUCTION"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Pinnacle Construction Co"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Sterling Partners Inc"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "UNITY ENGINEERING"
+          ],
+          [
+            "Ironwood Mechanical"
+          ],
+          [
+            "Bluestone Development"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Ironwood Mechanical LLC"
+          ],
+          [
+            "Crescent Builders LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Sterling Contractors Co"
+          ],
+          [
+            "Unity Electric Inc"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "project_count"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            11
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            9
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            8
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            5
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            5
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            4
+          ],
+          [
+            "Crescent Builders LLC",
+            "CMP-100005",
+            4
+          ],
+          [
+            "Bluestone Development",
+            "CMP-100009",
+            4
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            4
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            4
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            4
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100007",
+            3
+          ],
+          [
+            "Pinnacle Construction Co",
+            "CMP-100034",
+            3
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            3
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100045",
+            3
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            3
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100003",
+            2
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100006",
+            2
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100011",
+            2
+          ],
+          [
+            "Ironwood Mechanical",
+            "CMP-100012",
+            2
+          ],
+          [
+            "BLUESTONE CONSTRUCTION",
+            "CMP-100025",
+            2
+          ],
+          [
+            "UNITY ENGINEERING",
+            "CMP-100033",
+            2
+          ],
+          [
+            "Sterling Contractors Co",
+            "CMP-100036",
+            2
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100044",
+            2
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            2
+          ]
+        ]
+      }
+    },
+    "AG-16": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Concrete LLC"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ],
+          [
+            "Pinnacle Construction"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Pinnacle Construction Co"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Sterling Partners Inc"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Bluestone Development"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Crescent Builders LLC"
+          ],
+          [
+            "Unity Electric Inc"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "project_count"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            4
+          ],
+          [
+            "Crescent Builders LLC",
+            "CMP-100005",
+            4
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100007",
+            3
+          ],
+          [
+            "Bluestone Development",
+            "CMP-100009",
+            4
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            5
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            4
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            4
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            9
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            8
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            4
+          ],
+          [
+            "Pinnacle Construction Co",
+            "CMP-100034",
+            3
+          ],
+          [
+            "Pinnacle Construction",
+            "CMP-100035",
+            3
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            5
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100045",
+            3
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            11
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            3
+          ]
+        ]
+      }
+    },
+    "AG-17": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Concrete LLC"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Sterling Partners Inc"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Bluestone Development"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Crescent Builders LLC"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "project_count"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            4
+          ],
+          [
+            "Crescent Builders LLC",
+            "CMP-100005",
+            4
+          ],
+          [
+            "Bluestone Development",
+            "CMP-100009",
+            4
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            5
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            4
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            4
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            9
+          ],
+          [
+            "Cobalt Structures",
+            "CMP-100020",
+            8
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100029",
+            4
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            5
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            11
+          ]
+        ]
+      }
+    },
+    "AG-18": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "project_count"
+        ],
+        "rows": [
+          [
+            "Unity Electric Inc",
+            16
+          ]
+        ]
+      }
+    },
+    "AG-19": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Cobalt Structures"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "contact_count"
+        ],
+        "rows": [
+          [
+            "Cobalt Structures",
+            17
+          ]
+        ]
+      }
+    },
+    "AG-20": {
+      "gold": {
+        "columns": [
+          "company",
+          "projects"
+        ],
+        "rows": [
+          [
+            "Granite Steel Works LLC",
+            1
+          ],
+          [
+            "Cobalt Structures Ltd",
+            1
+          ],
+          [
+            "Cobalt Structures",
+            9
+          ],
+          [
+            "Bluestone Construction Inc",
+            2
+          ],
+          [
+            "BLUESTONE CONSTRUCTION",
+            2
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "project_count"
+        ],
+        "rows": [
+          [
+            "Cobalt Structures",
+            8
+          ],
+          [
+            "BLUESTONE CONSTRUCTION",
+            2
+          ],
+          [
+            "Granite Steel Works LLC",
+            1
+          ],
+          [
+            "Cobalt Structures Ltd",
+            1
+          ],
+          [
+            "Cobalt Structures",
+            1
+          ],
+          [
+            "Bluestone Construction Inc",
+            1
+          ],
+          [
+            "Bluestone Construction Inc",
+            1
+          ]
+        ]
+      }
+    },
+    "AG-21": {
+      "gold": {
+        "columns": [
+          "company",
+          "projects"
+        ],
+        "rows": [
+          [
+            "Crescent Builders LLC",
+            7
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            6
+          ],
+          [
+            "Ironwood Mechanical",
+            2
+          ],
+          [
+            "Frontier Steel Works Inc",
+            1
+          ]
+        ]
+      },
+      "generated": {
+        "error": "CypherSyntaxError: {neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: Invalid input ':': expected an expression (line 2, column 19 (offset: 58))\n\"WITH c, count(c)-[:PARTICIPATES_IN]->(p:Project) AS project_count\"\n                   ^} {gql_status: 42001} {gql_status_description: error: syntax error or access rule violation - invalid syntax}"
+      }
+    },
+    "AG-22": {
+      "gold": {
+        "columns": [
+          "stage",
+          "projects"
+        ],
+        "rows": [
+          [
+            "Post-Construction",
+            28
+          ],
+          [
+            "Pre-Construction",
+            33
+          ],
+          [
+            "Bidding",
+            29
+          ],
+          [
+            "Course of Construction",
+            33
+          ],
+          [
+            "Warranty",
+            27
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "p.stage",
+          "project_count"
+        ],
+        "rows": [
+          [
+            "Post-Construction",
+            28
+          ],
+          [
+            "Pre-Construction",
+            33
+          ],
+          [
+            "Bidding",
+            29
+          ],
+          [
+            "Course of Construction",
+            33
+          ],
+          [
+            "Warranty",
+            27
+          ]
+        ]
+      }
+    },
+    "AG-23": {
+      "gold": {
+        "columns": [
+          "job_title",
+          "contacts"
+        ],
+        "rows": [
+          [
+            "Field Engineer",
+            44
+          ],
+          [
+            "Superintendent",
+            32
+          ],
+          [
+            "VP of Operations",
+            51
+          ],
+          [
+            "Safety Manager",
+            37
+          ],
+          [
+            "Controller",
+            38
+          ],
+          [
+            "Procurement Lead",
+            36
+          ],
+          [
+            "Project Manager",
+            42
+          ],
+          [
+            "Estimator",
+            48
+          ],
+          [
+            "Owner",
+            33
+          ],
+          [
+            "Project Engineer",
+            39
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "contact.job_title",
+          "count"
+        ],
+        "rows": [
+          [
+            "Superintendent",
+            32
+          ],
+          [
+            "VP of Operations",
+            51
+          ],
+          [
+            "Project Manager",
+            42
+          ],
+          [
+            "Project Engineer",
+            39
+          ],
+          [
+            "Owner",
+            33
+          ],
+          [
+            "Field Engineer",
+            44
+          ],
+          [
+            "Estimator",
+            48
+          ],
+          [
+            "Procurement Lead",
+            36
+          ],
+          [
+            "Safety Manager",
+            37
+          ],
+          [
+            "Controller",
+            38
+          ]
+        ]
+      }
+    },
+    "AG-24": {
+      "gold": {
+        "columns": [
+          "total_value"
+        ],
+        "rows": [
+          [
+            5600000.0
+          ]
+        ]
+      },
+      "generated": {
+        "error": "CypherTypeError: {neo4j_code: Neo.ClientError.Statement.TypeError} {message: SUM() can only handle numerical values, duration, or null, but received: String} {gql_status: 22N38} {gql_status_description: error: data exception - invalid function argument. Invalid argument to the function SUM().}"
+      }
+    },
+    "AG-25": {
+      "gold": {
+        "columns": [
+          "average_value"
+        ],
+        "rows": [
+          [
+            13433333.333333332
+          ]
+        ]
+      },
+      "generated": {
+        "error": "CypherTypeError: {neo4j_code: Neo.ClientError.Statement.TypeError} {message: AVG() can only handle numerical values, duration, or null, but received: String} {gql_status: 22N38} {gql_status_description: error: data exception - invalid function argument. Invalid argument to the function AVG().}"
+      }
+    },
+    "AF-01": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Pioneer Construction LLC"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Granite Steel Works LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Cobalt Structures Ltd"
+          ],
+          [
+            "Cobalt Structures"
+          ],
+          [
+            "Silverleaf Engineering Ltd"
+          ],
+          [
+            "Bluestone Construction Inc"
+          ],
+          [
+            "Vantage Structures Co"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Vantage Steel Works Ltd"
+          ],
+          [
+            "Vantage Steel Works Ltd"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.acv_usd"
+        ],
+        "rows": []
+      }
+    },
+    "AF-02": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Granite Steel Works LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Silverleaf Engineering Ltd"
+          ],
+          [
+            "Vantage Structures Co"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.acv_usd"
+        ],
+        "rows": []
+      }
+    },
+    "AF-03": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Granite Steel Works LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Vantage Structures Co"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.acv_usd"
+        ],
+        "rows": []
+      }
+    },
+    "AF-04": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Vantage Structures Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.acv_usd"
+        ],
+        "rows": []
+      }
+    },
+    "AF-05": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Pioneer Construction LLC"
+          ],
+          [
+            "Pioneer Construction"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Ironwood Mechanical LLC"
+          ],
+          [
+            "Ironwood Mechanical LLC"
+          ],
+          [
+            "Ironwood Mechanical"
+          ],
+          [
+            "Granite Steel Works LLC"
+          ],
+          [
+            "Summit Concrete LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Cobalt Structures Ltd"
+          ],
+          [
+            "Silverleaf Engineering Ltd"
+          ],
+          [
+            "Bluestone Construction Inc"
+          ],
+          [
+            "BLUESTONE CONSTRUCTION"
+          ],
+          [
+            "Vantage Structures Co"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Vantage Steel Works Ltd"
+          ],
+          [
+            "Unity Engineering LLC"
+          ],
+          [
+            "Pinnacle Construction Co"
+          ],
+          [
+            "Sterling Contractors Co"
+          ],
+          [
+            "Sterling Partners Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ],
+          [
+            "Bluestone Builders Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "c.estimated_acv"
+        ],
+        "rows": [
+          [
+            "Vantage Structures Co",
+            "CMP-100027",
+            "24761370"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            "17543596"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100016",
+            "17543596"
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            "17543596"
+          ],
+          [
+            "Granite Steel Works LLC",
+            "CMP-100013",
+            "13803841"
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100006",
+            "12240929"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            "10387044"
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100003",
+            "4867332"
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            "4867332"
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100028",
+            "2910650"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100044",
+            "2440946"
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            "2440946"
+          ],
+          [
+            "Silverleaf Engineering Ltd",
+            "CMP-100022",
+            "1987696"
+          ],
+          [
+            "Vantage Steel Works Ltd",
+            "CMP-100030",
+            "1682073"
+          ],
+          [
+            "Pioneer Construction LLC",
+            "CMP-100000",
+            "1613499"
+          ],
+          [
+            "Pioneer Construction",
+            "CMP-100001",
+            "1613499"
+          ],
+          [
+            "Bluestone Construction Inc",
+            "CMP-100023",
+            "1522790"
+          ],
+          [
+            "BLUESTONE CONSTRUCTION",
+            "CMP-100025",
+            "1522790"
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            "1342233"
+          ],
+          [
+            "Cobalt Structures Ltd",
+            "CMP-100019",
+            "1203054"
+          ],
+          [
+            "Sterling Partners Inc",
+            "CMP-100042",
+            "812900"
+          ],
+          [
+            "Unity Engineering LLC",
+            "CMP-100032",
+            "812826"
+          ],
+          [
+            "Summit Concrete LLC",
+            "CMP-100014",
+            "809652"
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100010",
+            "755656"
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            "CMP-100011",
+            "755656"
+          ],
+          [
+            "Ironwood Mechanical",
+            "CMP-100012",
+            "755656"
+          ],
+          [
+            "Pinnacle Construction Co",
+            "CMP-100034",
+            "544899"
+          ],
+          [
+            "Sterling Contractors Co",
+            "CMP-100036",
+            "519753"
+          ],
+          [
+            "Bluestone Builders Co",
+            "CMP-100049",
+            "500973"
+          ]
+        ]
+      }
+    },
+    "AF-06": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Pioneer Construction LLC"
+          ],
+          [
+            "Pioneer Construction"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Granite Steel Works LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Bluestone Group Inc"
+          ],
+          [
+            "Cobalt Structures Ltd"
+          ],
+          [
+            "Silverleaf Engineering Ltd"
+          ],
+          [
+            "Bluestone Construction Inc"
+          ],
+          [
+            "BLUESTONE CONSTRUCTION"
+          ],
+          [
+            "Vantage Structures Co"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Vantage Steel Works Ltd"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.golden_company_id",
+          "toFloat(c.estimated_acv)"
+        ],
+        "rows": [
+          [
+            "Pioneer Construction LLC",
+            "CMP-100000",
+            1613499.0
+          ],
+          [
+            "Pioneer Construction",
+            "CMP-100001",
+            1613499.0
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100003",
+            4867332.0
+          ],
+          [
+            "Summit Partners LLC",
+            "CMP-100004",
+            4867332.0
+          ],
+          [
+            "Timberline Group LLC",
+            "CMP-100006",
+            12240929.0
+          ],
+          [
+            "Granite Steel Works LLC",
+            "CMP-100013",
+            13803841.0
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100015",
+            17543596.0
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100016",
+            17543596.0
+          ],
+          [
+            "Horizon Builders LLC",
+            "CMP-100017",
+            17543596.0
+          ],
+          [
+            "Bluestone Group Inc",
+            "CMP-100018",
+            1342233.0
+          ],
+          [
+            "Cobalt Structures Ltd",
+            "CMP-100019",
+            1203054.0
+          ],
+          [
+            "Silverleaf Engineering Ltd",
+            "CMP-100022",
+            1987696.0
+          ],
+          [
+            "Bluestone Construction Inc",
+            "CMP-100023",
+            1522790.0
+          ],
+          [
+            "BLUESTONE CONSTRUCTION",
+            "CMP-100025",
+            1522790.0
+          ],
+          [
+            "Vantage Structures Co",
+            "CMP-100027",
+            24761370.0
+          ],
+          [
+            "Westfield Structures Inc",
+            "CMP-100028",
+            2910650.0
+          ],
+          [
+            "Vantage Steel Works Ltd",
+            "CMP-100030",
+            1682073.0
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100044",
+            2440946.0
+          ],
+          [
+            "Unity Electric Inc",
+            "CMP-100046",
+            2440946.0
+          ],
+          [
+            "Northgate Steel Works Co",
+            "CMP-100048",
+            10387044.0
+          ]
+        ]
+      }
+    },
+    "AF-07": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Summit Partners LLC"
+          ],
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Granite Steel Works LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Vantage Structures Co"
+          ],
+          [
+            "Westfield Structures Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Unity Electric Inc"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.estimated_acv"
+        ],
+        "rows": [
+          [
+            "Vantage Structures Co",
+            "24761370"
+          ],
+          [
+            "Horizon Builders LLC",
+            "17543596"
+          ],
+          [
+            "Horizon Builders LLC",
+            "17543596"
+          ],
+          [
+            "Horizon Builders LLC",
+            "17543596"
+          ],
+          [
+            "Granite Steel Works LLC",
+            "13803841"
+          ],
+          [
+            "Timberline Group LLC",
+            "12240929"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "10387044"
+          ],
+          [
+            "Summit Partners LLC",
+            "4867332"
+          ],
+          [
+            "Summit Partners LLC",
+            "4867332"
+          ],
+          [
+            "Westfield Structures Inc",
+            "2910650"
+          ],
+          [
+            "Unity Electric Inc",
+            "2440946"
+          ],
+          [
+            "Unity Electric Inc",
+            "2440946"
+          ]
+        ]
+      }
+    },
+    "AF-08": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Timberline Group LLC"
+          ],
+          [
+            "Granite Steel Works LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Vantage Structures Co"
+          ],
+          [
+            "Northgate Steel Works Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.estimated_acv"
+        ],
+        "rows": [
+          [
+            "Vantage Structures Co",
+            "24761370"
+          ],
+          [
+            "Horizon Builders LLC",
+            "17543596"
+          ],
+          [
+            "Horizon Builders LLC",
+            "17543596"
+          ],
+          [
+            "Horizon Builders LLC",
+            "17543596"
+          ],
+          [
+            "Granite Steel Works LLC",
+            "13803841"
+          ],
+          [
+            "Timberline Group LLC",
+            "12240929"
+          ],
+          [
+            "Northgate Steel Works Co",
+            "10387044"
+          ]
+        ]
+      }
+    },
+    "AF-09": {
+      "gold": {
+        "columns": [
+          "acv"
+        ],
+        "rows": [
+          [
+            "0.455"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "acv"
+        ],
+        "rows": [
+          [
+            "0.455"
+          ],
+          [
+            "0.455"
+          ],
+          [
+            "0.455"
+          ],
+          [
+            "0.455"
+          ],
+          [
+            "0.455"
+          ],
+          [
+            "0.455"
+          ],
+          [
+            "0.455"
+          ],
+          [
+            "0.455"
+          ],
+          [
+            "0.455"
+          ],
+          [
+            "0.455"
+          ]
+        ]
+      }
+    },
+    "AF-10": {
+      "gold": {
+        "columns": [
+          "acv"
+        ],
+        "rows": [
+          [
+            "4.941"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.acv_usd"
+        ],
+        "rows": [
+          [
+            "4.941"
+          ],
+          [
+            "4.941"
+          ],
+          [
+            "4.941"
+          ],
+          [
+            "4.941"
+          ],
+          [
+            "4.941"
+          ],
+          [
+            "4.941"
+          ],
+          [
+            "4.941"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      }
+    },
+    "AF-11": {
+      "gold": {
+        "columns": [
+          "acv"
+        ],
+        "rows": [
+          [
+            "0.344"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.acv_usd"
+        ],
+        "rows": [
+          [
+            "0.344"
+          ],
+          [
+            "0.344"
+          ],
+          [
+            "0.344"
+          ],
+          [
+            "0.344"
+          ],
+          [
+            "0.344"
+          ],
+          [
+            "0.344"
+          ],
+          [
+            "0.344"
+          ],
+          [
+            "0.344"
+          ]
+        ]
+      }
+    },
+    "AF-12": {
+      "gold": {
+        "columns": [
+          "estimated_acv"
+        ],
+        "rows": [
+          [
+            "396988"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.estimated_acv"
+        ],
+        "rows": [
+          [
+            "396988"
+          ],
+          [
+            "396988"
+          ],
+          [
+            "396988"
+          ],
+          [
+            "396988"
+          ],
+          [
+            "396988"
+          ],
+          [
+            "396988"
+          ],
+          [
+            "396988"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      }
+    },
+    "AF-13": {
+      "gold": {
+        "columns": [
+          "estimated_acv"
+        ],
+        "rows": [
+          [
+            "13803841"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.estimated_acv"
+        ],
+        "rows": [
+          [
+            "13803841"
+          ],
+          [
+            "13803841"
+          ],
+          [
+            "13803841"
+          ],
+          [
+            "13803841"
+          ],
+          [
+            "13803841"
+          ],
+          [
+            "13803841"
+          ],
+          [
+            "13803841"
+          ],
+          [
+            "13803841"
+          ]
+        ]
+      }
+    },
+    "AF-14": {
+      "gold": {
+        "columns": [
+          "estimated_acv"
+        ],
+        "rows": [
+          [
+            "812900"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "c.estimated_acv"
+        ],
+        "rows": [
+          [
+            "812900"
+          ],
+          [
+            "812900"
+          ],
+          [
+            "812900"
+          ],
+          [
+            "812900"
+          ],
+          [
+            "812900"
+          ],
+          [
+            "812900"
+          ],
+          [
+            "812900"
+          ]
+        ]
+      }
+    },
+    "AF-15": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Denver Hospital Expansion"
+          ],
+          [
+            "Denver Hospital Expansion Phase 3"
+          ],
+          [
+            "Tampa Mixed-Use Tower Phase 2"
+          ],
+          [
+            "Charlotte Hospital Expansion"
+          ],
+          [
+            "Seattle Library Renovation"
+          ],
+          [
+            "Tampa Library Renovation"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.is_active",
+          "p.estimated_value_usd"
+        ],
+        "rows": [
+          [
+            "Denver Hospital Expansion",
+            "true",
+            "11700000"
+          ],
+          [
+            "Denver Hospital Expansion Phase 3",
+            "true",
+            "23500000"
+          ],
+          [
+            "Tampa Mixed-Use Tower Phase 2",
+            "true",
+            "4300000"
+          ],
+          [
+            "Charlotte Hospital Expansion",
+            "true",
+            "22800000"
+          ],
+          [
+            "Seattle Library Renovation",
+            "true",
+            "8400000"
+          ],
+          [
+            "Denver Hospital Expansion",
+            "true",
+            "22800000"
+          ],
+          [
+            "Denver Hospital Expansion",
+            "true",
+            "11700000"
+          ],
+          [
+            "Denver Hospital Expansion",
+            "true",
+            "19200000"
+          ],
+          [
+            "Tampa Library Renovation",
+            "true",
+            "18700000"
+          ]
+        ]
+      }
+    },
+    "AF-16": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Phoenix Apartment Complex Phase 3"
+          ],
+          [
+            "Charlotte Medical Office Building"
+          ],
+          [
+            "Atlanta Data Center"
+          ],
+          [
+            "Portland Library Renovation"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.is_active"
+        ],
+        "rows": [
+          [
+            "Phoenix Apartment Complex Phase 3",
+            "true"
+          ],
+          [
+            "Charlotte Medical Office Building",
+            "true"
+          ],
+          [
+            "Atlanta Data Center",
+            "true"
+          ],
+          [
+            "Portland Library Renovation",
+            "true"
+          ]
+        ]
+      }
+    },
+    "AF-17": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Tampa Elementary School Phase 2"
+          ],
+          [
+            "Columbus Parking Structure Phase 1"
+          ],
+          [
+            "Charlotte Mixed-Use Tower Phase 2"
+          ],
+          [
+            "Phoenix Mixed-Use Tower Phase 1"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.is_active"
+        ],
+        "rows": [
+          [
+            "Tampa Elementary School Phase 2",
+            "true"
+          ],
+          [
+            "Columbus Parking Structure Phase 1",
+            "true"
+          ],
+          [
+            "Charlotte Mixed-Use Tower Phase 2",
+            "true"
+          ],
+          [
+            "Tampa Elementary School Phase 2",
+            "true"
+          ],
+          [
+            "Phoenix Mixed-Use Tower Phase 1",
+            "true"
+          ]
+        ]
+      }
+    },
+    "AF-18": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Seattle Data Center"
+          ],
+          [
+            "Salt Lake City Parking Structure Phase 3"
+          ],
+          [
+            "Charlotte Distribution Center Phase 1"
+          ],
+          [
+            "San Diego Hospital Expansion Phase 2"
+          ],
+          [
+            "Phoenix Medical Office Building"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.is_active",
+          "p.estimated_value_usd"
+        ],
+        "rows": [
+          [
+            "Seattle Data Center",
+            "true",
+            "16200000"
+          ],
+          [
+            "Salt Lake City Parking Structure Phase 3",
+            "true",
+            "12100000"
+          ],
+          [
+            "Charlotte Distribution Center Phase 1",
+            "true",
+            "23500000"
+          ],
+          [
+            "San Diego Hospital Expansion Phase 2",
+            "true",
+            "2400000"
+          ],
+          [
+            "Phoenix Medical Office Building",
+            "true",
+            "11500000"
+          ]
+        ]
+      }
+    },
+    "AF-19": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Tampa Elementary School Phase 2"
+          ],
+          [
+            "Austin Water Treatment Plant"
+          ],
+          [
+            "Portland Data Center"
+          ],
+          [
+            "Seattle Library Renovation Phase 1"
+          ],
+          [
+            "Tampa Elementary School"
+          ],
+          [
+            "Phoenix Mixed-Use Tower Phase 3"
+          ],
+          [
+            "Charlotte Distribution Center Phase 1"
+          ],
+          [
+            "San Diego Parking Structure Phase 2"
+          ],
+          [
+            "Seattle Elementary School Phase 3"
+          ],
+          [
+            "Chicago Elementary School Phase 3"
+          ],
+          [
+            "Salt Lake City Water Treatment Plant"
+          ],
+          [
+            "Denver Hospital Expansion Phase 3"
+          ],
+          [
+            "Portland Medical Office Building"
+          ],
+          [
+            "Nashville Elementary School"
+          ],
+          [
+            "Denver Hospital Expansion"
+          ],
+          [
+            "Charlotte Parking Structure Phase 1"
+          ],
+          [
+            "Denver Library Renovation Phase 2"
+          ],
+          [
+            "Charlotte Hospital Expansion"
+          ],
+          [
+            "Seattle Data Center Phase 3"
+          ],
+          [
+            "Seattle Distribution Center"
+          ],
+          [
+            "San Diego Mixed-Use Tower Phase 1"
+          ],
+          [
+            "Boston Mixed-Use Tower Phase 1"
+          ],
+          [
+            "San Diego Data Center Phase 2"
+          ],
+          [
+            "Atlanta Library Renovation Phase 2"
+          ],
+          [
+            "Charlotte Library Renovation Phase 1"
+          ],
+          [
+            "Seattle Retail Center"
+          ],
+          [
+            "Austin Apartment Complex"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.estimated_value_usd"
+        ],
+        "rows": [
+          [
+            "Seattle Retail Center",
+            "25000000"
+          ],
+          [
+            "Tampa Elementary School Phase 2",
+            "24600000"
+          ],
+          [
+            "Portland Data Center",
+            "24500000"
+          ],
+          [
+            "Seattle Data Center Phase 3",
+            "24300000"
+          ],
+          [
+            "Portland Medical Office Building",
+            "24200000"
+          ],
+          [
+            "Denver Hospital Expansion",
+            "24200000"
+          ],
+          [
+            "Charlotte Library Renovation Phase 1",
+            "24100000"
+          ],
+          [
+            "Seattle Distribution Center",
+            "23900000"
+          ],
+          [
+            "San Diego Parking Structure Phase 2",
+            "23600000"
+          ],
+          [
+            "Charlotte Distribution Center Phase 1",
+            "23500000"
+          ],
+          [
+            "Denver Hospital Expansion Phase 3",
+            "23500000"
+          ],
+          [
+            "San Diego Data Center Phase 2",
+            "23100000"
+          ],
+          [
+            "Seattle Elementary School Phase 3",
+            "23000000"
+          ],
+          [
+            "Charlotte Hospital Expansion",
+            "22800000"
+          ],
+          [
+            "Denver Hospital Expansion",
+            "22800000"
+          ],
+          [
+            "San Diego Parking Structure Phase 2",
+            "22700000"
+          ],
+          [
+            "Charlotte Parking Structure Phase 1",
+            "22200000"
+          ],
+          [
+            "Seattle Library Renovation Phase 1",
+            "22100000"
+          ],
+          [
+            "Denver Library Renovation Phase 2",
+            "22100000"
+          ],
+          [
+            "Austin Apartment Complex",
+            "22100000"
+          ],
+          [
+            "Austin Water Treatment Plant",
+            "21400000"
+          ],
+          [
+            "Chicago Elementary School Phase 3",
+            "21200000"
+          ],
+          [
+            "San Diego Mixed-Use Tower Phase 1",
+            "21200000"
+          ],
+          [
+            "Tampa Elementary School",
+            "20600000"
+          ],
+          [
+            "Salt Lake City Water Treatment Plant",
+            "20600000"
+          ],
+          [
+            "Atlanta Library Renovation Phase 2",
+            "20600000"
+          ],
+          [
+            "Boston Mixed-Use Tower Phase 1",
+            "20300000"
+          ],
+          [
+            "Phoenix Mixed-Use Tower Phase 3",
+            "20100000"
+          ],
+          [
+            "Nashville Elementary School",
+            "20100000"
+          ]
+        ]
+      }
+    },
+    "AF-20": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Tampa Elementary School Phase 2"
+          ],
+          [
+            "Portland Data Center"
+          ],
+          [
+            "Seattle Library Renovation Phase 1"
+          ],
+          [
+            "Charlotte Distribution Center Phase 1"
+          ],
+          [
+            "San Diego Parking Structure Phase 2"
+          ],
+          [
+            "Seattle Elementary School Phase 3"
+          ],
+          [
+            "Denver Hospital Expansion Phase 3"
+          ],
+          [
+            "Portland Medical Office Building"
+          ],
+          [
+            "Denver Hospital Expansion"
+          ],
+          [
+            "Charlotte Parking Structure Phase 1"
+          ],
+          [
+            "Denver Library Renovation Phase 2"
+          ],
+          [
+            "Charlotte Hospital Expansion"
+          ],
+          [
+            "Seattle Data Center Phase 3"
+          ],
+          [
+            "Seattle Distribution Center"
+          ],
+          [
+            "San Diego Data Center Phase 2"
+          ],
+          [
+            "Charlotte Library Renovation Phase 1"
+          ],
+          [
+            "Seattle Retail Center"
+          ],
+          [
+            "Austin Apartment Complex"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.estimated_value_usd"
+        ],
+        "rows": [
+          [
+            "Seattle Retail Center",
+            "25000000"
+          ],
+          [
+            "Tampa Elementary School Phase 2",
+            "24600000"
+          ],
+          [
+            "Portland Data Center",
+            "24500000"
+          ],
+          [
+            "Seattle Data Center Phase 3",
+            "24300000"
+          ],
+          [
+            "Portland Medical Office Building",
+            "24200000"
+          ],
+          [
+            "Denver Hospital Expansion",
+            "24200000"
+          ],
+          [
+            "Charlotte Library Renovation Phase 1",
+            "24100000"
+          ],
+          [
+            "Seattle Distribution Center",
+            "23900000"
+          ],
+          [
+            "San Diego Parking Structure Phase 2",
+            "23600000"
+          ],
+          [
+            "Charlotte Distribution Center Phase 1",
+            "23500000"
+          ],
+          [
+            "Denver Hospital Expansion Phase 3",
+            "23500000"
+          ],
+          [
+            "San Diego Data Center Phase 2",
+            "23100000"
+          ],
+          [
+            "Seattle Elementary School Phase 3",
+            "23000000"
+          ],
+          [
+            "Charlotte Hospital Expansion",
+            "22800000"
+          ],
+          [
+            "Denver Hospital Expansion",
+            "22800000"
+          ],
+          [
+            "San Diego Parking Structure Phase 2",
+            "22700000"
+          ],
+          [
+            "Charlotte Parking Structure Phase 1",
+            "22200000"
+          ],
+          [
+            "Seattle Library Renovation Phase 1",
+            "22100000"
+          ],
+          [
+            "Denver Library Renovation Phase 2",
+            "22100000"
+          ],
+          [
+            "Austin Apartment Complex",
+            "22100000"
+          ]
+        ]
+      }
+    },
+    "AF-21": {
+      "gold": {
+        "columns": [
+          "project"
+        ],
+        "rows": [
+          [
+            "Tampa Elementary School Phase 2"
+          ],
+          [
+            "Portland Data Center"
+          ],
+          [
+            "Portland Medical Office Building"
+          ],
+          [
+            "Denver Hospital Expansion"
+          ],
+          [
+            "Seattle Data Center Phase 3"
+          ],
+          [
+            "Charlotte Library Renovation Phase 1"
+          ],
+          [
+            "Seattle Retail Center"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "project_name",
+          "p.estimated_value_usd"
+        ],
+        "rows": [
+          [
+            "Seattle Retail Center",
+            "25000000"
+          ],
+          [
+            "Tampa Elementary School Phase 2",
+            "24600000"
+          ],
+          [
+            "Portland Data Center",
+            "24500000"
+          ],
+          [
+            "Seattle Data Center Phase 3",
+            "24300000"
+          ],
+          [
+            "Portland Medical Office Building",
+            "24200000"
+          ],
+          [
+            "Denver Hospital Expansion",
+            "24200000"
+          ],
+          [
+            "Charlotte Library Renovation Phase 1",
+            "24100000"
+          ]
+        ]
+      }
+    },
+    "AF-22": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Vantage Structures Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "toFloat(c.acv_usd)"
+        ],
+        "rows": [
+          [
+            "Pioneer Construction LLC",
+            1.98
+          ],
+          [
+            "Ironwood Concrete Co",
+            0.344
+          ],
+          [
+            "Summit Partners LLC",
+            4.941
+          ],
+          [
+            "Crescent Builders LLC",
+            0.268
+          ],
+          [
+            "Timberline Group LLC",
+            10.991
+          ],
+          [
+            "Timberline Group LLC",
+            10.991
+          ],
+          [
+            "Bluestone Development Co",
+            0.003
+          ],
+          [
+            "Bluestone Development",
+            0.003
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            0.66
+          ],
+          [
+            "Granite Steel Works LLC",
+            13.643
+          ],
+          [
+            "Summit Concrete LLC",
+            0.862
+          ],
+          [
+            "Horizon Builders LLC",
+            17.73
+          ],
+          [
+            "Horizon Builders LLC",
+            17.73
+          ],
+          [
+            "Bluestone Group Inc",
+            1.159
+          ],
+          [
+            "Cobalt Structures Ltd",
+            1.29
+          ],
+          [
+            "Cobalt Structures",
+            1.29
+          ],
+          [
+            "Silverleaf Engineering Ltd",
+            2.056
+          ],
+          [
+            "Bluestone Construction Inc",
+            1.596
+          ],
+          [
+            "Frontier Steel Works Inc",
+            0.159
+          ],
+          [
+            "Vantage Structures Co",
+            19.503
+          ],
+          [
+            "Westfield Structures Inc",
+            2.746
+          ],
+          [
+            "Vantage Steel Works Ltd",
+            1.767
+          ],
+          [
+            "Vantage Steel Works Ltd",
+            1.767
+          ],
+          [
+            "Unity Engineering LLC",
+            0.807
+          ],
+          [
+            "UNITY ENGINEERING",
+            0.807
+          ],
+          [
+            "Pinnacle Construction Co",
+            0.465
+          ],
+          [
+            "Pinnacle Construction",
+            0.465
+          ],
+          [
+            "Sterling Contractors Co",
+            0.415
+          ],
+          [
+            "Evergreen Builders Ltd",
+            0.39
+          ],
+          [
+            "Evergreen Builders Ltd",
+            0.39
+          ],
+          [
+            "Summit Development Co",
+            0.455
+          ],
+          [
+            "Unity Builders LLC",
+            0.02
+          ],
+          [
+            "Sterling Partners Inc",
+            0.772
+          ],
+          [
+            "Pioneer Electric Co",
+            0.176
+          ],
+          [
+            "Unity Electric Inc",
+            2.516
+          ],
+          [
+            "Timberline Mechanical Co",
+            0.454
+          ],
+          [
+            "Northgate Steel Works Co",
+            12.87
+          ],
+          [
+            "Bluestone Builders Co",
+            0.479
+          ]
+        ]
+      }
+    },
+    "AF-23": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Vantage Structures Co"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "estimated_acv"
+        ],
+        "rows": [
+          [
+            "Vantage Structures Co",
+            24761370.0
+          ]
+        ]
+      }
+    },
+    "AF-24": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Bluestone Development Co"
+          ],
+          [
+            "Bluestone Development"
+          ],
+          [
+            "Unity Builders LLC"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "toFloat(c.acv_usd)"
+        ],
+        "rows": [
+          [
+            "Pioneer Construction LLC",
+            1.98
+          ],
+          [
+            "Ironwood Concrete Co",
+            0.344
+          ],
+          [
+            "Summit Partners LLC",
+            4.941
+          ],
+          [
+            "Crescent Builders LLC",
+            0.268
+          ],
+          [
+            "Timberline Group LLC",
+            10.991
+          ],
+          [
+            "Timberline Group LLC",
+            10.991
+          ],
+          [
+            "Bluestone Development Co",
+            0.003
+          ],
+          [
+            "Bluestone Development",
+            0.003
+          ],
+          [
+            "Ironwood Mechanical LLC",
+            0.66
+          ],
+          [
+            "Granite Steel Works LLC",
+            13.643
+          ],
+          [
+            "Summit Concrete LLC",
+            0.862
+          ],
+          [
+            "Horizon Builders LLC",
+            17.73
+          ],
+          [
+            "Horizon Builders LLC",
+            17.73
+          ],
+          [
+            "Bluestone Group Inc",
+            1.159
+          ],
+          [
+            "Cobalt Structures Ltd",
+            1.29
+          ],
+          [
+            "Cobalt Structures",
+            1.29
+          ],
+          [
+            "Silverleaf Engineering Ltd",
+            2.056
+          ],
+          [
+            "Bluestone Construction Inc",
+            1.596
+          ],
+          [
+            "Frontier Steel Works Inc",
+            0.159
+          ],
+          [
+            "Vantage Structures Co",
+            19.503
+          ],
+          [
+            "Westfield Structures Inc",
+            2.746
+          ],
+          [
+            "Vantage Steel Works Ltd",
+            1.767
+          ],
+          [
+            "Vantage Steel Works Ltd",
+            1.767
+          ],
+          [
+            "Unity Engineering LLC",
+            0.807
+          ],
+          [
+            "UNITY ENGINEERING",
+            0.807
+          ],
+          [
+            "Pinnacle Construction Co",
+            0.465
+          ],
+          [
+            "Pinnacle Construction",
+            0.465
+          ],
+          [
+            "Sterling Contractors Co",
+            0.415
+          ],
+          [
+            "Evergreen Builders Ltd",
+            0.39
+          ],
+          [
+            "Evergreen Builders Ltd",
+            0.39
+          ],
+          [
+            "Summit Development Co",
+            0.455
+          ],
+          [
+            "Unity Builders LLC",
+            0.02
+          ],
+          [
+            "Sterling Partners Inc",
+            0.772
+          ],
+          [
+            "Pioneer Electric Co",
+            0.176
+          ],
+          [
+            "Unity Electric Inc",
+            2.516
+          ],
+          [
+            "Timberline Mechanical Co",
+            0.454
+          ],
+          [
+            "Northgate Steel Works Co",
+            12.87
+          ],
+          [
+            "Bluestone Builders Co",
+            0.479
+          ]
+        ]
+      }
+    },
+    "AF-25": {
+      "gold": {
+        "columns": [
+          "company"
+        ],
+        "rows": [
+          [
+            "Vantage Structures Co"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Horizon Builders LLC"
+          ],
+          [
+            "Granite Steel Works LLC"
+          ]
+        ]
+      },
+      "generated": {
+        "columns": [
+          "company_name",
+          "c.estimated_acv"
+        ],
+        "rows": [
+          [
+            "Vantage Structures Co",
+            "24761370"
+          ],
+          [
+            "Horizon Builders LLC",
+            "17543596"
+          ],
+          [
+            "Horizon Builders LLC",
+            "17543596"
+          ],
+          [
+            "Horizon Builders LLC",
+            "17543596"
+          ],
+          [
+            "Granite Steel Works LLC",
+            "13803841"
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,343 @@
+id,category,template,question,true_rows,generated_on_golden,generated_on_golden_strict,generated_on_golden_rows,gold_on_golden,gold_on_golden_strict,gold_on_golden_rows,generated_on_raw,generated_on_raw_strict,generated_on_raw_rows,gold_on_raw,gold_on_raw_strict,gold_on_raw_rows,generated_cypher
+SH-01,single_hop,company_city,Which city is Sterling Contractors Co based in?,1,True,False,2,True,True,1,True,False,2,True,True,1,"MATCH (c:Company {name: 'Sterling Contractors Co'})-[:PARTICIPATES_IN]->(p:Project)
+RETURN c.city"
+SH-02,single_hop,company_city,Which city is Crescent Builders LLC based in?,1,True,False,6,True,True,1,True,False,7,True,True,1,"MATCH (c:Company {name: ""Crescent Builders LLC""})-[:PARTICIPATES_IN]->(p:Project)
+RETURN c.city"
+SH-03,single_hop,company_city,Which city is Pioneer Construction LLC based in?,1,False,False,0,True,True,1,False,False,0,True,True,1,"MATCH (c:Company {name: 'Pioneer Construction LLC'})-[:PARTICIPATES_IN]->(p:Project)
+RETURN c.city"
+SH-04,single_hop,company_website,What is the website of Unity Builders LLC?,1,True,False,4,True,True,1,True,False,4,True,False,2,"MATCH (c:Company {name: ""Unity Builders LLC""})-[:PARTICIPATES_IN]->(p:Project)
+RETURN c.website"
+SH-05,single_hop,company_website,What is the website of Summit Concrete LLC?,1,True,False,8,True,True,1,True,False,9,True,True,1,"MATCH (c:Company {name: ""Summit Concrete LLC""})-[:PARTICIPATES_IN]->(p:Project)
+RETURN c.website"
+SH-06,single_hop,company_website,What is the website of Granite Steel Works LLC?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company {name: ""Granite Steel Works LLC""})-[:PARTICIPATES_IN]->(p:Project)
+RETURN c.website"
+SH-07,single_hop,contact_job_title,What is the job title of Morgan Haddad?,1,False,False,1,True,True,1,False,False,1,True,True,1,"MATCH (c:Contact {full_name: 'Morgan Haddad'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(p:Contact)
+RETURN p.job_title"
+SH-08,single_hop,contact_job_title,What is the job title of Jordan Fischer?,1,False,False,1,True,True,1,False,False,1,True,True,1,"MATCH (c:Contact {full_name: 'Jordan Fischer'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(p:Contact)
+RETURN p.job_title"
+SH-09,single_hop,contact_job_title,What is the job title of Logan Chen?,1,False,False,0,True,True,1,False,False,0,True,True,1,"MATCH (c:Contact {full_name: 'Logan Chen'})-[:EMPLOYS]->(p:Contact)
+RETURN p.job_title"
+SH-10,single_hop,contact_email,What is the email address of Jordan Nguyen?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Contact {full_name: 'Jordan Nguyen'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(p:Company)
+RETURN c.email"
+SH-11,single_hop,contact_email,What is the email address of Casey Novak?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Contact {full_name: 'Casey Novak'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(p:Company)
+RETURN c.email"
+SH-12,single_hop,contact_email,What is the email address of Hayden Garcia?,1,False,False,error,True,True,1,False,False,error,True,True,1,"MATCH (c:Contact {full_name: 'Hayden Garcia'})-[:EMPLOYS]->(p:Company)
+OPTIONAL MATCH p
+RETURN c.email"
+SH-13,single_hop,project_stage,What stage is the project Portland Distribution Center in?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (p:Project {name: 'Portland Distribution Center'})
+RETURN p.stage"
+SH-14,single_hop,project_stage,What stage is the project Tampa Elementary School Phase 2 in?,1,True,True,1,True,True,1,False,False,2,False,False,2,"MATCH (p:Project {name: 'Tampa Elementary School Phase 2'})
+RETURN p.stage"
+SH-15,single_hop,project_stage,What stage is the project Charlotte Library Renovation Phase 1 in?,1,True,True,1,True,True,1,False,False,2,False,False,2,"MATCH (p:Project {name: 'Charlotte Library Renovation Phase 1'})
+RETURN p.stage"
+SH-16,single_hop,company_projects,Which projects does Granite Steel Works LLC participate in?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company {name: ""Granite Steel Works LLC""})-[:PARTICIPATES_IN]->(p:Project)
+RETURN p.name AS project_name"
+SH-17,single_hop,company_projects,Which projects does Summit Concrete LLC participate in?,8,True,True,8,True,True,8,True,False,9,True,True,8,"MATCH (c:Company {name: 'Summit Concrete LLC'})-[:PARTICIPATES_IN]->(p:Project)
+RETURN p.name AS project_name"
+SH-18,single_hop,company_projects,Which projects does Pinnacle Construction Co participate in?,11,True,True,11,True,True,11,False,False,3,False,False,3,"MATCH (c:Company {name: 'Pinnacle Construction Co'})-[:PARTICIPATES_IN]->(p:Project)
+RETURN p.name AS project_name"
+SH-19,single_hop,company_contacts,Who are the contacts at Pinnacle Construction Co?,14,True,True,1,True,True,14,False,False,1,False,False,8,"MATCH (c:Company {name: ""Pinnacle Construction Co""})-[:EMPLOYS]->(contact:Contact)
+RETURN collect(DISTINCT contact.full_name) AS contacts"
+SH-20,single_hop,company_contacts,Who are the contacts at Pioneer Construction LLC?,15,True,True,1,True,True,15,False,False,1,False,False,6,"MATCH (c:Company {name: ""Pioneer Construction LLC""})-[:EMPLOYS]->(contact:Contact)
+RETURN collect(DISTINCT contact.full_name)"
+SH-21,single_hop,contact_company,Which company does Sam Brennan work for?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Sam Brennan'})
+RETURN c.name AS company_name, c.golden_company_id"
+SH-22,single_hop,contact_company,Which company does Jordan Tanaka work for?,1,True,True,1,True,True,1,True,False,1,True,False,1,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Jordan Tanaka'})
+RETURN c.name AS company_name, c.golden_company_id"
+SH-23,single_hop,contact_company,Which company does Jordan Nguyen work for?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Jordan Nguyen'})
+RETURN c.name AS company_name, c.golden_company_id"
+SH-24,single_hop,project_company,Which company participates in the project Denver Bridge Rehabilitation Phase 3?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Denver Bridge Rehabilitation Phase 3'})
+RETURN c.name"
+SH-25,single_hop,project_company,Which company participates in the project Charlotte Mixed-Use Tower?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Charlotte Mixed-Use Tower'})
+RETURN c.name"
+MH-01,multihop,contact_company_projects,Which projects does the company that employs Skyler Patel participate in?,10,False,False,1,True,True,10,False,False,1,False,False,8,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Skyler Patel'})
+OPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)
+WITH c, collect(DISTINCT p) AS projects
+WHERE projects IS NOT NULL
+RETURN projects"
+MH-02,multihop,contact_company_projects,Which projects does the company that employs Emerson Brennan participate in?,10,False,False,1,True,True,10,False,False,1,False,False,1,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Emerson Brennan'})
+OPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)
+WITH c, collect(DISTINCT p) AS projects
+WHERE projects IS NOT NULL
+RETURN projects"
+MH-03,multihop,contact_company_projects,Which projects does the company that employs Rowan Mendez participate in?,1,False,False,1,True,True,1,False,False,1,False,False,0,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Rowan Mendez'})
+OPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)
+WITH c, collect(DISTINCT p) AS projects
+WHERE projects IS NOT NULL
+RETURN projects"
+MH-04,multihop,contact_company_projects,Which projects does the company that employs Parker Mendez participate in?,1,False,False,1,True,True,1,False,False,1,True,True,1,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Parker Mendez'})
+OPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)
+WITH c, collect(DISTINCT p) AS projects
+WHERE projects IS NOT NULL
+RETURN projects"
+MH-05,multihop,contact_company_projects,Which projects does the company that employs Robin Iyer participate in?,9,False,False,1,True,True,9,False,False,1,True,True,9,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Robin Iyer'})
+OPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)
+WITH c, collect(DISTINCT p) AS projects
+WHERE projects IS NOT NULL
+RETURN projects"
+MH-06,multihop,project_company_contacts,Who are the contacts at the company that participates in the project San Diego Mixed-Use Tower Phase 1?,30,True,True,1,True,True,30,False,False,1,False,False,17,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'San Diego Mixed-Use Tower Phase 1'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN collect(DISTINCT contact.full_name) AS contacts"
+MH-07,multihop,project_company_contacts,Who are the contacts at the company that participates in the project Columbus Hospital Expansion Phase 3?,24,True,True,1,True,True,24,False,False,1,False,False,6,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Columbus Hospital Expansion Phase 3'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN collect(DISTINCT contact.full_name) AS contacts"
+MH-08,multihop,project_company_contacts,Who are the contacts at the company that participates in the project Seattle Mixed-Use Tower Phase 3?,12,True,True,1,True,True,12,True,True,1,True,True,12,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Seattle Mixed-Use Tower Phase 3'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN collect(DISTINCT contact.full_name) AS contacts"
+MH-09,multihop,project_company_contacts,Who are the contacts at the company that participates in the project Charlotte Medical Office Building Phase 3?,19,True,True,1,True,True,19,False,False,1,False,False,10,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Charlotte Medical Office Building Phase 3'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN collect(DISTINCT contact.full_name) AS contacts"
+MH-10,multihop,project_company_contacts,Who are the contacts at the company that participates in the project Seattle Data Center Phase 3?,8,True,True,1,True,True,8,True,True,1,True,True,8,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Seattle Data Center Phase 3'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN collect(DISTINCT contact.full_name) AS contacts"
+MH-11,multihop,city_companies_with_active_project,Which companies based in San Diego have at least one active project?,1,True,False,3,True,True,1,True,False,3,True,False,2,"MATCH (c:Company {city: 'San Diego'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})
+RETURN c.name AS company_name, c.golden_company_id, p.is_active"
+MH-12,multihop,city_companies_with_active_project,Which companies based in Nashville have at least one active project?,1,True,False,6,True,True,1,True,False,6,True,False,2,"MATCH (c:Company {city: 'Nashville'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})
+RETURN c.name AS company_name, c.golden_company_id, p.is_active"
+MH-13,multihop,city_companies_with_active_project,Which companies based in Columbus have at least one active project?,3,True,False,10,True,True,3,True,False,11,True,True,3,"MATCH (c:Company {city: 'Columbus'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})
+RETURN c.name AS company_name, c.golden_company_id, p.is_active"
+MH-14,multihop,city_companies_with_active_project,Which companies based in Charlotte have at least one active project?,3,True,False,20,True,True,3,True,False,21,True,True,3,"MATCH (c:Company {city: 'Charlotte'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})
+RETURN c.name AS company_name, c.golden_company_id, p.is_active"
+MH-15,multihop,city_active_projects,Which active projects belong to companies based in Denver?,9,True,True,9,True,True,9,True,False,10,True,True,9,"MATCH (c:Company {city: 'Denver'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})
+RETURN p.name AS project_name, p.estimated_value_usd"
+MH-16,multihop,city_active_projects,Which active projects belong to companies based in Nashville?,6,True,True,6,True,True,6,True,True,6,True,True,6,"MATCH (c:Company {city: 'Nashville'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})
+RETURN p.name AS project_name, p.estimated_value_usd"
+MH-17,multihop,city_active_projects,Which active projects belong to companies based in Boston?,9,True,True,9,True,True,9,True,True,9,True,True,9,"MATCH (c:Company {city: 'Boston'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})
+RETURN p.name AS project_name, p.estimated_value_usd"
+MH-18,multihop,city_active_projects,Which active projects belong to companies based in San Diego?,3,True,True,3,True,True,3,True,True,3,True,True,3,"MATCH (c:Company {city: 'San Diego'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})
+RETURN p.name AS project_name, p.estimated_value_usd"
+MH-19,multihop,stage_and_job_title_companies,Which companies have a project in the Post-Construction stage and employ a contact with the job title Procurement Lead?,10,False,False,50,True,True,10,False,False,36,True,False,10,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE p.stage = 'Post-Construction'
+WITH c, p
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+WHERE contact.job_title = 'Procurement Lead'
+RETURN c.name AS company_name, c.golden_company_id, p.name AS project_name
+ORDER BY c.name ASC
+LIMIT 50"
+MH-20,multihop,stage_and_job_title_companies,Which companies have a project in the Bidding stage and employ a contact with the job title Project Manager?,8,False,False,38,True,True,8,False,False,34,False,False,8,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE p.stage = 'Bidding'
+WITH c, p
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+WHERE contact.job_title = 'Project Manager'
+RETURN c.name AS company_name, c.golden_company_id, p.name AS project_name"
+MH-21,multihop,stage_and_job_title_companies,Which companies have a project in the Post-Construction stage and employ a contact with the job title Field Engineer?,11,False,False,50,True,True,11,False,False,39,False,False,11,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE p.stage = 'Post-Construction'
+WITH c, p
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+WHERE contact.job_title = 'Field Engineer'
+RETURN c.name AS company_name, c.golden_company_id, p.name AS project_name
+ORDER BY c.name ASC
+LIMIT 50"
+MH-22,multihop,stage_and_job_title_companies,Which companies have a project in the Pre-Construction stage and employ a contact with the job title Superintendent?,13,False,False,15,True,True,13,False,False,20,True,False,13,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE p.stage = 'Pre-Construction'
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+WHERE contact.job_title = 'Superintendent'
+RETURN c.name AS company_name, c.golden_company_id, collect(DISTINCT contact.full_name) AS contacts"
+MH-23,multihop,stage_and_job_title_contacts,Which contacts with the job title Project Manager work at companies that have a project in the Course of Construction stage?,24,True,False,58,True,True,24,False,False,22,False,False,17,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE p.stage = 'Course of Construction'
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+WHERE contact.job_title = 'Project Manager'
+WITH c, contact
+WHERE contact IS NOT NULL
+RETURN c.name AS company_name, contact.full_name"
+MH-24,multihop,stage_and_job_title_contacts,Which contacts with the job title Field Engineer work at companies that have a project in the Bidding stage?,20,True,False,42,True,True,20,False,False,29,False,False,17,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE p.stage = 'Bidding'
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+WHERE contact.job_title = 'Field Engineer'
+WITH c, contact
+WHERE contact IS NOT NULL
+RETURN c.name AS company_name, contact.full_name"
+MH-25,multihop,stage_and_job_title_contacts,Which contacts with the job title Project Manager work at companies that have a project in the Warranty stage?,22,True,False,36,True,True,22,False,False,11,False,False,9,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE p.stage = 'Warranty'
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+WHERE contact.job_title = 'Project Manager'
+WITH c, contact
+WHERE contact IS NOT NULL
+RETURN c.name AS company_name, contact.full_name"
+AG-01,aggregation,count_company_projects,How many projects does Vantage Steel Works Ltd have?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company {name: 'Vantage Steel Works Ltd'})-[:PARTICIPATES_IN]->(p:Project)
+WITH c, count(p) AS project_count
+RETURN project_count"
+AG-02,aggregation,count_company_projects,How many projects does Sterling Contractors Co have?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company {name: 'Sterling Contractors Co'})-[:PARTICIPATES_IN]->(p:Project)
+RETURN count(p) AS project_count"
+AG-03,aggregation,count_company_projects,How many projects does Timberline Group LLC have?,1,True,True,1,True,True,1,False,False,2,True,True,1,"MATCH (c:Company {name: 'Timberline Group LLC'})-[:PARTICIPATES_IN]->(p:Project)
+WITH c, count(p) AS project_count
+RETURN project_count"
+AG-04,aggregation,count_company_contacts,How many contacts does Bluestone Builders Co employ?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company {name: 'Bluestone Builders Co'})-[:EMPLOYS]->(contact:Contact)
+RETURN count(contact)"
+AG-05,aggregation,count_company_contacts,How many contacts does Silverleaf Engineering Ltd employ?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company {name: 'Silverleaf Engineering Ltd'})-[:EMPLOYS]->(contact:Contact)
+RETURN count(contact)"
+AG-06,aggregation,count_company_contacts,How many contacts does Summit Partners LLC employ?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company {name: ""Summit Partners LLC""})-[:EMPLOYS]->(contact:Contact)
+RETURN count(contact)"
+AG-07,aggregation,count_city_companies,How many companies are based in Nashville?,1,True,True,1,True,True,1,False,False,1,False,False,1,"MATCH (c:Company)
+WHERE c.city = 'Nashville'
+RETURN count(*)"
+AG-08,aggregation,count_city_companies,How many companies are based in Chicago?,1,True,True,1,True,True,1,False,False,1,False,False,1,"MATCH (c:Company)
+WHERE c.city = 'Chicago'
+RETURN count(*)"
+AG-09,aggregation,count_all_companies,How many companies are there?,1,True,True,1,True,True,1,False,False,1,False,False,1,"MATCH (c:Company)
+RETURN count(*)"
+AG-10,aggregation,count_all_projects,How many projects are there?,1,True,True,1,True,True,1,False,False,1,False,False,1,"MATCH (p:Project)
+RETURN count(p)"
+AG-11,aggregation,count_active_projects,How many active projects are there?,1,True,True,1,True,True,1,False,False,1,False,False,1,"MATCH (p:Project)
+WHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'
+RETURN count(*)"
+AG-12,aggregation,companies_with_n_projects,Which companies have 2 or more projects?,19,True,True,19,True,True,19,True,False,28,True,False,28,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WITH c, count(p) AS project_count
+WHERE project_count >= 2
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN c.name AS company_name, c.golden_company_id, project_count, collect(DISTINCT contact.full_name) AS contacts
+ORDER BY project_count DESC
+LIMIT 50"
+AG-13,aggregation,companies_with_n_projects,Which companies have 3 or more projects?,18,True,True,18,True,True,18,False,False,23,False,False,23,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WITH c, count(p) AS project_count
+WHERE project_count >= 3
+RETURN c.name AS company_name, c.golden_company_id, project_count"
+AG-14,aggregation,companies_with_n_projects,Which companies have 5 or more projects?,12,True,True,12,True,True,12,False,False,12,False,False,12,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WITH c, count(p) AS project_count
+WHERE project_count >= 5
+RETURN c.name AS company_name, c.golden_company_id, project_count"
+AG-15,aggregation,companies_with_n_active_projects,Which companies have 2 or more active projects?,19,True,True,19,True,True,19,False,False,25,False,False,25,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'
+WITH c, count(p) AS project_count
+WHERE project_count >= 2
+RETURN c.name AS company_name, c.golden_company_id, project_count
+ORDER BY project_count DESC
+LIMIT 50"
+AG-16,aggregation,companies_with_n_active_projects,Which companies have 3 or more active projects?,15,True,True,15,True,True,15,False,False,16,False,False,16,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'
+WITH c, count(p) AS project_count
+WHERE project_count >= 3
+RETURN c.name AS company_name, c.golden_company_id, project_count"
+AG-17,aggregation,companies_with_n_active_projects,Which companies have 4 or more active projects?,13,True,True,13,True,True,13,False,False,11,False,False,11,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'
+WITH c, count(p) AS project_count
+WHERE project_count >= 4
+RETURN c.name AS company_name, c.golden_company_id, project_count"
+AG-18,aggregation,company_most_projects,Which company has the most projects?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)
+WITH c, count(p) AS project_count
+ORDER BY project_count DESC
+LIMIT 1
+RETURN c.name AS company_name, project_count"
+AG-19,aggregation,company_most_contacts,Which company employs the most contacts?,1,True,True,1,True,True,1,True,False,1,True,False,1,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact)
+WITH c, count(contact) AS contact_count
+RETURN c.name AS company_name, contact_count
+ORDER BY contact_count DESC
+LIMIT 1"
+AG-20,aggregation,projects_per_company_in_city,How many projects does each company based in Tampa have?,3,True,True,3,True,True,3,False,False,7,False,False,5,"MATCH (c:Company {city: 'Tampa'})-[:PARTICIPATES_IN]->(p:Project)
+WITH c, count(p) AS project_count
+RETURN c.name AS company_name, project_count
+ORDER BY project_count DESC
+LIMIT 50"
+AG-21,aggregation,projects_per_company_in_city,How many projects does each company based in Minneapolis have?,3,False,False,error,True,True,3,False,False,error,False,False,4,"MATCH (c:Company {city: 'Minneapolis'})
+WITH c, count(c)-[:PARTICIPATES_IN]->(p:Project) AS project_count
+RETURN c.name AS company_name, project_count"
+AG-22,aggregation,projects_per_stage,How many projects are in each stage?,5,True,True,5,True,True,5,False,False,5,False,False,5,"MATCH (p:Project)
+RETURN p.stage, COUNT(p) AS project_count"
+AG-23,aggregation,contacts_per_job_title,How many contacts have each job title?,10,True,True,10,True,True,10,True,True,10,True,True,10,"MATCH (c:Company)-[:EMPLOYS]->(contact:Contact)
+RETURN contact.job_title, COUNT(contact) AS count"
+AG-24,aggregation,sum_company_project_value,What is the total estimated value of the projects of Evergreen Builders Ltd?,1,False,False,error,True,True,1,False,False,error,True,True,1,"MATCH (c:Company {name: 'Evergreen Builders Ltd'})-[:PARTICIPATES_IN]->(p:Project)
+RETURN sum(p.estimated_value_usd) AS total_estimated_value"
+AG-25,aggregation,avg_stage_project_value,What is the average estimated value of projects in the Course of Construction stage?,1,False,False,error,True,True,1,False,False,error,False,False,1,"MATCH (p:Project {stage: 'Course of Construction'})
+WITH p, AVG(p.estimated_value_usd) AS average_estimated_value
+RETURN average_estimated_value"
+AF-01,ambiguous_fields,acv_above_millions,Which companies have an ACV above 1 million?,14,False,False,0,True,True,14,False,False,0,True,False,18,"MATCH (c:Company)
+WHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 1000000
+RETURN c.name AS company_name, c.acv_usd
+ORDER BY toFloat(c.acv_usd) DESC
+LIMIT 50"
+AF-02,ambiguous_fields,acv_above_millions,Which companies have an ACV above 2 million?,9,False,False,0,True,True,9,False,False,0,True,False,11,"MATCH (c:Company)
+WHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 2000000
+RETURN c.name AS company_name, c.acv_usd"
+AF-03,ambiguous_fields,acv_above_millions,Which companies have an ACV above 5 million?,5,False,False,0,True,True,5,False,False,0,True,False,7,"MATCH (c:Company)
+WHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 5000000
+RETURN c.name AS company_name, c.acv_usd
+ORDER BY toFloat(c.acv_usd) DESC
+LIMIT 50"
+AF-04,ambiguous_fields,acv_above_millions,Which companies have an ACV above 15 million?,2,False,False,0,True,True,2,False,False,0,True,False,3,"MATCH (c:Company)
+WHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 15000000
+RETURN c.name AS company_name, c.acv_usd
+ORDER BY toFloat(c.acv_usd) DESC
+LIMIT 50"
+AF-05,ambiguous_fields,estimated_acv_above,Which companies have an estimated ACV above 500000?,21,True,True,21,True,True,21,True,False,29,True,False,29,"MATCH (c:Company)
+WHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 500000
+RETURN c.name AS company_name, c.golden_company_id, c.estimated_acv
+ORDER BY toFloat(c.estimated_acv) DESC
+LIMIT 50"
+AF-06,ambiguous_fields,estimated_acv_above,Which companies have an estimated ACV above 1000000?,14,True,True,14,True,True,14,True,False,20,True,False,20,"MATCH (c:Company)
+WHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 1000000
+RETURN c.name AS company_name, c.golden_company_id, toFloat(c.estimated_acv)"
+AF-07,ambiguous_fields,estimated_acv_above,Which companies have an estimated ACV above 2 million dollars?,8,True,True,8,True,True,8,True,False,12,True,False,12,"MATCH (c:Company)
+WHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 2000000
+RETURN c.name AS company_name, c.estimated_acv
+ORDER BY toFloat(c.estimated_acv) DESC
+LIMIT 50"
+AF-08,ambiguous_fields,estimated_acv_above,Which companies have an estimated ACV above 10 million dollars?,5,True,True,5,True,True,5,True,False,7,True,False,7,"MATCH (c:Company)
+WHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 10000000
+RETURN c.name AS company_name, c.estimated_acv
+ORDER BY toFloat(c.estimated_acv) DESC
+LIMIT 50"
+AF-09,ambiguous_fields,company_acv,What is the ACV of Summit Development Co?,1,True,False,10,True,True,1,True,False,10,True,True,1,"MATCH (c:Company {name: ""Summit Development Co""})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN c.acv_usd AS acv"
+AF-10,ambiguous_fields,company_acv,What is the ACV of Summit Partners LLC?,1,True,False,16,True,True,1,False,False,16,False,False,2,"MATCH (c:Company {name: ""Summit Partners LLC""})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN c.acv_usd"
+AF-11,ambiguous_fields,company_acv,What is the ACV of Ironwood Concrete Co?,1,True,False,8,True,True,1,True,False,8,True,True,1,"MATCH (c:Company {name: 'Ironwood Concrete Co'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN c.acv_usd"
+AF-12,ambiguous_fields,company_estimated_acv,What is the estimated ACV of Evergreen Builders Ltd?,1,True,False,16,True,True,1,False,False,16,False,False,2,"MATCH (c:Company {name: 'Evergreen Builders Ltd'})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN c.estimated_acv"
+AF-13,ambiguous_fields,company_estimated_acv,What is the estimated ACV of Granite Steel Works LLC?,1,True,False,8,True,True,1,True,False,8,True,True,1,"MATCH (c:Company {name: ""Granite Steel Works LLC""})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN c.estimated_acv"
+AF-14,ambiguous_fields,company_estimated_acv,What is the estimated ACV of Sterling Partners Inc?,1,True,False,7,True,True,1,True,False,7,True,True,1,"MATCH (c:Company {name: ""Sterling Partners Inc""})
+OPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)
+RETURN c.estimated_acv"
+AF-15,ambiguous_fields,company_active_projects,Which projects of Bluestone Group Inc are active?,6,True,True,6,True,True,6,True,False,9,True,True,6,"MATCH (c:Company {name: 'Bluestone Group Inc'})-[:PARTICIPATES_IN]->(p:Project)
+WHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'
+RETURN p.name AS project_name, p.is_active, p.estimated_value_usd"
+AF-16,ambiguous_fields,company_active_projects,Which projects of Crescent Builders LLC are active?,4,True,True,4,True,True,4,True,True,4,True,True,4,"MATCH (c:Company {name: 'Crescent Builders LLC'})-[:PARTICIPATES_IN]->(p:Project)
+WHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'
+RETURN p.name AS project_name, p.is_active"
+AF-17,ambiguous_fields,company_active_projects,Which projects of Summit Concrete LLC are active?,4,True,True,4,True,True,4,True,False,5,True,True,4,"MATCH (c:Company {name: 'Summit Concrete LLC'})-[:PARTICIPATES_IN]->(p:Project)
+WHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'
+RETURN p.name AS project_name, p.is_active"
+AF-18,ambiguous_fields,company_active_projects,Which projects of Timberline Group LLC are active?,5,True,True,5,True,True,5,True,True,5,True,True,5,"MATCH (c:Company {name: 'Timberline Group LLC'})-[:PARTICIPATES_IN]->(p:Project)
+WHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'
+RETURN p.name AS project_name, p.is_active, p.estimated_value_usd"
+AF-19,ambiguous_fields,project_value_above_millions,Which projects have an estimated value above 20 million dollars?,24,True,False,25,True,True,24,False,False,29,False,False,27,"MATCH (p:Project)
+WHERE p.estimated_value_usd IS NOT NULL AND p.estimated_value_usd <> '' AND toFloat(p.estimated_value_usd) > 20000000
+RETURN p.name AS project_name, p.estimated_value_usd
+ORDER BY toFloat(p.estimated_value_usd) DESC
+LIMIT 50"
+AF-20,ambiguous_fields,project_value_above_millions,Which projects have an estimated value above 22 million dollars?,16,True,False,17,True,True,16,False,False,20,False,False,18,"MATCH (p:Project)
+WHERE p.estimated_value_usd IS NOT NULL AND p.estimated_value_usd <> '' AND toFloat(p.estimated_value_usd) > 22000000
+RETURN p.name AS project_name, p.estimated_value_usd
+ORDER BY toFloat(p.estimated_value_usd) DESC
+LIMIT 50"
+AF-21,ambiguous_fields,project_value_above_millions,Which projects have an estimated value above 24 million dollars?,6,True,True,6,True,True,6,False,False,7,False,False,7,"MATCH (p:Project)
+WHERE p.estimated_value_usd IS NOT NULL AND p.estimated_value_usd <> '' AND toFloat(p.estimated_value_usd) > 24000000
+RETURN p.name AS project_name, p.estimated_value_usd
+ORDER BY toFloat(p.estimated_value_usd) DESC
+LIMIT 50"
+AF-22,ambiguous_fields,highest_acv,Which company has the highest ACV?,1,False,False,30,True,True,1,False,False,38,True,True,1,"MATCH (c:Company)
+WHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 0
+RETURN c.name AS company_name, toFloat(c.acv_usd)"
+AF-23,ambiguous_fields,highest_estimated_acv,Which company has the highest estimated ACV?,1,True,True,1,True,True,1,True,True,1,True,True,1,"MATCH (c:Company)
+WHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> ''
+RETURN c.name AS company_name, toFloat(c.estimated_acv) AS estimated_acv
+ORDER BY toFloat(c.estimated_acv) DESC
+LIMIT 1"
+AF-24,ambiguous_fields,three_lowest_acv,Which three companies have the lowest ACV?,3,False,False,30,True,True,3,False,False,38,False,False,3,"MATCH (c:Company)
+WHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 0
+RETURN c.name AS company_name, toFloat(c.acv_usd)"
+AF-25,ambiguous_fields,five_highest_estimated_acv,Which five companies have the highest estimated ACV?,5,True,True,5,True,True,5,False,False,5,False,False,5,"MATCH (c:Company)
+WHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 50000
+RETURN c.name AS company_name, c.estimated_acv
+ORDER BY toFloat(c.estimated_acv) DESC
+LIMIT 5"

@@ -1,0 +1,706 @@
+{
+  "seed": 42,
+  "max_true_rows": 50,
+  "questions": [
+    {
+      "id": "SH-01",
+      "category": "single_hop",
+      "template": "company_city",
+      "question": "Which city is Sterling Contractors Co based in?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Sterling Contractors Co' RETURN c.city AS city"
+    },
+    {
+      "id": "SH-02",
+      "category": "single_hop",
+      "template": "company_city",
+      "question": "Which city is Crescent Builders LLC based in?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Crescent Builders LLC' RETURN c.city AS city"
+    },
+    {
+      "id": "SH-03",
+      "category": "single_hop",
+      "template": "company_city",
+      "question": "Which city is Pioneer Construction LLC based in?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Pioneer Construction LLC' RETURN c.city AS city"
+    },
+    {
+      "id": "SH-04",
+      "category": "single_hop",
+      "template": "company_website",
+      "question": "What is the website of Unity Builders LLC?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Unity Builders LLC' RETURN c.website AS website"
+    },
+    {
+      "id": "SH-05",
+      "category": "single_hop",
+      "template": "company_website",
+      "question": "What is the website of Summit Concrete LLC?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Summit Concrete LLC' RETURN c.website AS website"
+    },
+    {
+      "id": "SH-06",
+      "category": "single_hop",
+      "template": "company_website",
+      "question": "What is the website of Granite Steel Works LLC?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Granite Steel Works LLC' RETURN c.website AS website"
+    },
+    {
+      "id": "SH-07",
+      "category": "single_hop",
+      "template": "contact_job_title",
+      "question": "What is the job title of Morgan Haddad?",
+      "gold_cypher": "MATCH (k:Contact) WHERE k.full_name = 'Morgan Haddad' RETURN k.job_title AS job_title"
+    },
+    {
+      "id": "SH-08",
+      "category": "single_hop",
+      "template": "contact_job_title",
+      "question": "What is the job title of Jordan Fischer?",
+      "gold_cypher": "MATCH (k:Contact) WHERE k.full_name = 'Jordan Fischer' RETURN k.job_title AS job_title"
+    },
+    {
+      "id": "SH-09",
+      "category": "single_hop",
+      "template": "contact_job_title",
+      "question": "What is the job title of Logan Chen?",
+      "gold_cypher": "MATCH (k:Contact) WHERE k.full_name = 'Logan Chen' RETURN k.job_title AS job_title"
+    },
+    {
+      "id": "SH-10",
+      "category": "single_hop",
+      "template": "contact_email",
+      "question": "What is the email address of Jordan Nguyen?",
+      "gold_cypher": "MATCH (k:Contact) WHERE k.full_name = 'Jordan Nguyen' RETURN k.email AS email"
+    },
+    {
+      "id": "SH-11",
+      "category": "single_hop",
+      "template": "contact_email",
+      "question": "What is the email address of Casey Novak?",
+      "gold_cypher": "MATCH (k:Contact) WHERE k.full_name = 'Casey Novak' RETURN k.email AS email"
+    },
+    {
+      "id": "SH-12",
+      "category": "single_hop",
+      "template": "contact_email",
+      "question": "What is the email address of Hayden Garcia?",
+      "gold_cypher": "MATCH (k:Contact) WHERE k.full_name = 'Hayden Garcia' RETURN k.email AS email"
+    },
+    {
+      "id": "SH-13",
+      "category": "single_hop",
+      "template": "project_stage",
+      "question": "What stage is the project Portland Distribution Center in?",
+      "gold_cypher": "MATCH (p:Project) WHERE p.name = 'Portland Distribution Center' RETURN p.stage AS stage"
+    },
+    {
+      "id": "SH-14",
+      "category": "single_hop",
+      "template": "project_stage",
+      "question": "What stage is the project Tampa Elementary School Phase 2 in?",
+      "gold_cypher": "MATCH (p:Project) WHERE p.name = 'Tampa Elementary School Phase 2' RETURN p.stage AS stage"
+    },
+    {
+      "id": "SH-15",
+      "category": "single_hop",
+      "template": "project_stage",
+      "question": "What stage is the project Charlotte Library Renovation Phase 1 in?",
+      "gold_cypher": "MATCH (p:Project) WHERE p.name = 'Charlotte Library Renovation Phase 1' RETURN p.stage AS stage"
+    },
+    {
+      "id": "SH-16",
+      "category": "single_hop",
+      "template": "company_projects",
+      "question": "Which projects does Granite Steel Works LLC participate in?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Granite Steel Works LLC' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "SH-17",
+      "category": "single_hop",
+      "template": "company_projects",
+      "question": "Which projects does Summit Concrete LLC participate in?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Summit Concrete LLC' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "SH-18",
+      "category": "single_hop",
+      "template": "company_projects",
+      "question": "Which projects does Pinnacle Construction Co participate in?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Pinnacle Construction Co' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "SH-19",
+      "category": "single_hop",
+      "template": "company_contacts",
+      "question": "Who are the contacts at Pinnacle Construction Co?",
+      "gold_cypher": "MATCH (c:Company)-[:EMPLOYS]->(k:Contact) WHERE c.name = 'Pinnacle Construction Co' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "SH-20",
+      "category": "single_hop",
+      "template": "company_contacts",
+      "question": "Who are the contacts at Pioneer Construction LLC?",
+      "gold_cypher": "MATCH (c:Company)-[:EMPLOYS]->(k:Contact) WHERE c.name = 'Pioneer Construction LLC' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "SH-21",
+      "category": "single_hop",
+      "template": "contact_company",
+      "question": "Which company does Sam Brennan work for?",
+      "gold_cypher": "MATCH (c:Company)-[:EMPLOYS]->(k:Contact) WHERE k.full_name = 'Sam Brennan' RETURN c.name AS company"
+    },
+    {
+      "id": "SH-22",
+      "category": "single_hop",
+      "template": "contact_company",
+      "question": "Which company does Jordan Tanaka work for?",
+      "gold_cypher": "MATCH (c:Company)-[:EMPLOYS]->(k:Contact) WHERE k.full_name = 'Jordan Tanaka' RETURN c.name AS company"
+    },
+    {
+      "id": "SH-23",
+      "category": "single_hop",
+      "template": "contact_company",
+      "question": "Which company does Jordan Nguyen work for?",
+      "gold_cypher": "MATCH (c:Company)-[:EMPLOYS]->(k:Contact) WHERE k.full_name = 'Jordan Nguyen' RETURN c.name AS company"
+    },
+    {
+      "id": "SH-24",
+      "category": "single_hop",
+      "template": "project_company",
+      "question": "Which company participates in the project Denver Bridge Rehabilitation Phase 3?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.name = 'Denver Bridge Rehabilitation Phase 3' RETURN c.name AS company"
+    },
+    {
+      "id": "SH-25",
+      "category": "single_hop",
+      "template": "project_company",
+      "question": "Which company participates in the project Charlotte Mixed-Use Tower?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.name = 'Charlotte Mixed-Use Tower' RETURN c.name AS company"
+    },
+    {
+      "id": "MH-01",
+      "category": "multihop",
+      "template": "contact_company_projects",
+      "question": "Which projects does the company that employs Skyler Patel participate in?",
+      "gold_cypher": "MATCH (k:Contact)<-[:EMPLOYS]-(c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE k.full_name = 'Skyler Patel' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "MH-02",
+      "category": "multihop",
+      "template": "contact_company_projects",
+      "question": "Which projects does the company that employs Emerson Brennan participate in?",
+      "gold_cypher": "MATCH (k:Contact)<-[:EMPLOYS]-(c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE k.full_name = 'Emerson Brennan' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "MH-03",
+      "category": "multihop",
+      "template": "contact_company_projects",
+      "question": "Which projects does the company that employs Rowan Mendez participate in?",
+      "gold_cypher": "MATCH (k:Contact)<-[:EMPLOYS]-(c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE k.full_name = 'Rowan Mendez' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "MH-04",
+      "category": "multihop",
+      "template": "contact_company_projects",
+      "question": "Which projects does the company that employs Parker Mendez participate in?",
+      "gold_cypher": "MATCH (k:Contact)<-[:EMPLOYS]-(c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE k.full_name = 'Parker Mendez' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "MH-05",
+      "category": "multihop",
+      "template": "contact_company_projects",
+      "question": "Which projects does the company that employs Robin Iyer participate in?",
+      "gold_cypher": "MATCH (k:Contact)<-[:EMPLOYS]-(c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE k.full_name = 'Robin Iyer' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "MH-06",
+      "category": "multihop",
+      "template": "project_company_contacts",
+      "question": "Who are the contacts at the company that participates in the project San Diego Mixed-Use Tower Phase 1?",
+      "gold_cypher": "MATCH (p:Project)<-[:PARTICIPATES_IN]-(c:Company)-[:EMPLOYS]->(k:Contact) WHERE p.name = 'San Diego Mixed-Use Tower Phase 1' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "MH-07",
+      "category": "multihop",
+      "template": "project_company_contacts",
+      "question": "Who are the contacts at the company that participates in the project Columbus Hospital Expansion Phase 3?",
+      "gold_cypher": "MATCH (p:Project)<-[:PARTICIPATES_IN]-(c:Company)-[:EMPLOYS]->(k:Contact) WHERE p.name = 'Columbus Hospital Expansion Phase 3' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "MH-08",
+      "category": "multihop",
+      "template": "project_company_contacts",
+      "question": "Who are the contacts at the company that participates in the project Seattle Mixed-Use Tower Phase 3?",
+      "gold_cypher": "MATCH (p:Project)<-[:PARTICIPATES_IN]-(c:Company)-[:EMPLOYS]->(k:Contact) WHERE p.name = 'Seattle Mixed-Use Tower Phase 3' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "MH-09",
+      "category": "multihop",
+      "template": "project_company_contacts",
+      "question": "Who are the contacts at the company that participates in the project Charlotte Medical Office Building Phase 3?",
+      "gold_cypher": "MATCH (p:Project)<-[:PARTICIPATES_IN]-(c:Company)-[:EMPLOYS]->(k:Contact) WHERE p.name = 'Charlotte Medical Office Building Phase 3' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "MH-10",
+      "category": "multihop",
+      "template": "project_company_contacts",
+      "question": "Who are the contacts at the company that participates in the project Seattle Data Center Phase 3?",
+      "gold_cypher": "MATCH (p:Project)<-[:PARTICIPATES_IN]-(c:Company)-[:EMPLOYS]->(k:Contact) WHERE p.name = 'Seattle Data Center Phase 3' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "MH-11",
+      "category": "multihop",
+      "template": "city_companies_with_active_project",
+      "question": "Which companies based in San Diego have at least one active project?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'San Diego' AND p.is_active = 'true' RETURN DISTINCT c.name AS company"
+    },
+    {
+      "id": "MH-12",
+      "category": "multihop",
+      "template": "city_companies_with_active_project",
+      "question": "Which companies based in Nashville have at least one active project?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'Nashville' AND p.is_active = 'true' RETURN DISTINCT c.name AS company"
+    },
+    {
+      "id": "MH-13",
+      "category": "multihop",
+      "template": "city_companies_with_active_project",
+      "question": "Which companies based in Columbus have at least one active project?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'Columbus' AND p.is_active = 'true' RETURN DISTINCT c.name AS company"
+    },
+    {
+      "id": "MH-14",
+      "category": "multihop",
+      "template": "city_companies_with_active_project",
+      "question": "Which companies based in Charlotte have at least one active project?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'Charlotte' AND p.is_active = 'true' RETURN DISTINCT c.name AS company"
+    },
+    {
+      "id": "MH-15",
+      "category": "multihop",
+      "template": "city_active_projects",
+      "question": "Which active projects belong to companies based in Denver?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'Denver' AND p.is_active = 'true' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "MH-16",
+      "category": "multihop",
+      "template": "city_active_projects",
+      "question": "Which active projects belong to companies based in Nashville?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'Nashville' AND p.is_active = 'true' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "MH-17",
+      "category": "multihop",
+      "template": "city_active_projects",
+      "question": "Which active projects belong to companies based in Boston?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'Boston' AND p.is_active = 'true' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "MH-18",
+      "category": "multihop",
+      "template": "city_active_projects",
+      "question": "Which active projects belong to companies based in San Diego?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'San Diego' AND p.is_active = 'true' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "MH-19",
+      "category": "multihop",
+      "template": "stage_and_job_title_companies",
+      "question": "Which companies have a project in the Post-Construction stage and employ a contact with the job title Procurement Lead?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.stage = 'Post-Construction' MATCH (c)-[:EMPLOYS]->(k:Contact) WHERE k.job_title = 'Procurement Lead' RETURN DISTINCT c.name AS company"
+    },
+    {
+      "id": "MH-20",
+      "category": "multihop",
+      "template": "stage_and_job_title_companies",
+      "question": "Which companies have a project in the Bidding stage and employ a contact with the job title Project Manager?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.stage = 'Bidding' MATCH (c)-[:EMPLOYS]->(k:Contact) WHERE k.job_title = 'Project Manager' RETURN DISTINCT c.name AS company"
+    },
+    {
+      "id": "MH-21",
+      "category": "multihop",
+      "template": "stage_and_job_title_companies",
+      "question": "Which companies have a project in the Post-Construction stage and employ a contact with the job title Field Engineer?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.stage = 'Post-Construction' MATCH (c)-[:EMPLOYS]->(k:Contact) WHERE k.job_title = 'Field Engineer' RETURN DISTINCT c.name AS company"
+    },
+    {
+      "id": "MH-22",
+      "category": "multihop",
+      "template": "stage_and_job_title_companies",
+      "question": "Which companies have a project in the Pre-Construction stage and employ a contact with the job title Superintendent?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.stage = 'Pre-Construction' MATCH (c)-[:EMPLOYS]->(k:Contact) WHERE k.job_title = 'Superintendent' RETURN DISTINCT c.name AS company"
+    },
+    {
+      "id": "MH-23",
+      "category": "multihop",
+      "template": "stage_and_job_title_contacts",
+      "question": "Which contacts with the job title Project Manager work at companies that have a project in the Course of Construction stage?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.stage = 'Course of Construction' MATCH (c)-[:EMPLOYS]->(k:Contact) WHERE k.job_title = 'Project Manager' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "MH-24",
+      "category": "multihop",
+      "template": "stage_and_job_title_contacts",
+      "question": "Which contacts with the job title Field Engineer work at companies that have a project in the Bidding stage?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.stage = 'Bidding' MATCH (c)-[:EMPLOYS]->(k:Contact) WHERE k.job_title = 'Field Engineer' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "MH-25",
+      "category": "multihop",
+      "template": "stage_and_job_title_contacts",
+      "question": "Which contacts with the job title Project Manager work at companies that have a project in the Warranty stage?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.stage = 'Warranty' MATCH (c)-[:EMPLOYS]->(k:Contact) WHERE k.job_title = 'Project Manager' RETURN DISTINCT k.full_name AS contact"
+    },
+    {
+      "id": "AG-01",
+      "category": "aggregation",
+      "template": "count_company_projects",
+      "question": "How many projects does Vantage Steel Works Ltd have?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Vantage Steel Works Ltd' RETURN count(DISTINCT p) AS projects"
+    },
+    {
+      "id": "AG-02",
+      "category": "aggregation",
+      "template": "count_company_projects",
+      "question": "How many projects does Sterling Contractors Co have?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Sterling Contractors Co' RETURN count(DISTINCT p) AS projects"
+    },
+    {
+      "id": "AG-03",
+      "category": "aggregation",
+      "template": "count_company_projects",
+      "question": "How many projects does Timberline Group LLC have?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Timberline Group LLC' RETURN count(DISTINCT p) AS projects"
+    },
+    {
+      "id": "AG-04",
+      "category": "aggregation",
+      "template": "count_company_contacts",
+      "question": "How many contacts does Bluestone Builders Co employ?",
+      "gold_cypher": "MATCH (c:Company)-[:EMPLOYS]->(k:Contact) WHERE c.name = 'Bluestone Builders Co' RETURN count(DISTINCT k) AS contacts"
+    },
+    {
+      "id": "AG-05",
+      "category": "aggregation",
+      "template": "count_company_contacts",
+      "question": "How many contacts does Silverleaf Engineering Ltd employ?",
+      "gold_cypher": "MATCH (c:Company)-[:EMPLOYS]->(k:Contact) WHERE c.name = 'Silverleaf Engineering Ltd' RETURN count(DISTINCT k) AS contacts"
+    },
+    {
+      "id": "AG-06",
+      "category": "aggregation",
+      "template": "count_company_contacts",
+      "question": "How many contacts does Summit Partners LLC employ?",
+      "gold_cypher": "MATCH (c:Company)-[:EMPLOYS]->(k:Contact) WHERE c.name = 'Summit Partners LLC' RETURN count(DISTINCT k) AS contacts"
+    },
+    {
+      "id": "AG-07",
+      "category": "aggregation",
+      "template": "count_city_companies",
+      "question": "How many companies are based in Nashville?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.city = 'Nashville' RETURN count(c) AS companies"
+    },
+    {
+      "id": "AG-08",
+      "category": "aggregation",
+      "template": "count_city_companies",
+      "question": "How many companies are based in Chicago?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.city = 'Chicago' RETURN count(c) AS companies"
+    },
+    {
+      "id": "AG-09",
+      "category": "aggregation",
+      "template": "count_all_companies",
+      "question": "How many companies are there?",
+      "gold_cypher": "MATCH (c:Company) RETURN count(c) AS companies"
+    },
+    {
+      "id": "AG-10",
+      "category": "aggregation",
+      "template": "count_all_projects",
+      "question": "How many projects are there?",
+      "gold_cypher": "MATCH (p:Project) RETURN count(p) AS projects"
+    },
+    {
+      "id": "AG-11",
+      "category": "aggregation",
+      "template": "count_active_projects",
+      "question": "How many active projects are there?",
+      "gold_cypher": "MATCH (p:Project) WHERE p.is_active = 'true' RETURN count(p) AS projects"
+    },
+    {
+      "id": "AG-12",
+      "category": "aggregation",
+      "template": "companies_with_n_projects",
+      "question": "Which companies have 2 or more projects?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WITH c, count(DISTINCT p) AS n WHERE n >= 2 RETURN c.name AS company"
+    },
+    {
+      "id": "AG-13",
+      "category": "aggregation",
+      "template": "companies_with_n_projects",
+      "question": "Which companies have 3 or more projects?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WITH c, count(DISTINCT p) AS n WHERE n >= 3 RETURN c.name AS company"
+    },
+    {
+      "id": "AG-14",
+      "category": "aggregation",
+      "template": "companies_with_n_projects",
+      "question": "Which companies have 5 or more projects?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WITH c, count(DISTINCT p) AS n WHERE n >= 5 RETURN c.name AS company"
+    },
+    {
+      "id": "AG-15",
+      "category": "aggregation",
+      "template": "companies_with_n_active_projects",
+      "question": "Which companies have 2 or more active projects?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.is_active = 'true' WITH c, count(DISTINCT p) AS n WHERE n >= 2 RETURN c.name AS company"
+    },
+    {
+      "id": "AG-16",
+      "category": "aggregation",
+      "template": "companies_with_n_active_projects",
+      "question": "Which companies have 3 or more active projects?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.is_active = 'true' WITH c, count(DISTINCT p) AS n WHERE n >= 3 RETURN c.name AS company"
+    },
+    {
+      "id": "AG-17",
+      "category": "aggregation",
+      "template": "companies_with_n_active_projects",
+      "question": "Which companies have 4 or more active projects?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE p.is_active = 'true' WITH c, count(DISTINCT p) AS n WHERE n >= 4 RETURN c.name AS company"
+    },
+    {
+      "id": "AG-18",
+      "category": "aggregation",
+      "template": "company_most_projects",
+      "question": "Which company has the most projects?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WITH c, count(DISTINCT p) AS n RETURN c.name AS company ORDER BY n DESC LIMIT 1"
+    },
+    {
+      "id": "AG-19",
+      "category": "aggregation",
+      "template": "company_most_contacts",
+      "question": "Which company employs the most contacts?",
+      "gold_cypher": "MATCH (c:Company)-[:EMPLOYS]->(k:Contact) WITH c, count(DISTINCT k) AS n RETURN c.name AS company ORDER BY n DESC LIMIT 1"
+    },
+    {
+      "id": "AG-20",
+      "category": "aggregation",
+      "template": "projects_per_company_in_city",
+      "question": "How many projects does each company based in Tampa have?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'Tampa' RETURN c.name AS company, count(DISTINCT p) AS projects"
+    },
+    {
+      "id": "AG-21",
+      "category": "aggregation",
+      "template": "projects_per_company_in_city",
+      "question": "How many projects does each company based in Minneapolis have?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.city = 'Minneapolis' RETURN c.name AS company, count(DISTINCT p) AS projects"
+    },
+    {
+      "id": "AG-22",
+      "category": "aggregation",
+      "template": "projects_per_stage",
+      "question": "How many projects are in each stage?",
+      "gold_cypher": "MATCH (p:Project) RETURN p.stage AS stage, count(p) AS projects"
+    },
+    {
+      "id": "AG-23",
+      "category": "aggregation",
+      "template": "contacts_per_job_title",
+      "question": "How many contacts have each job title?",
+      "gold_cypher": "MATCH (k:Contact) RETURN k.job_title AS job_title, count(k) AS contacts"
+    },
+    {
+      "id": "AG-24",
+      "category": "aggregation",
+      "template": "sum_company_project_value",
+      "question": "What is the total estimated value of the projects of Evergreen Builders Ltd?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Evergreen Builders Ltd' RETURN sum(toFloat(p.estimated_value_usd)) AS total_value"
+    },
+    {
+      "id": "AG-25",
+      "category": "aggregation",
+      "template": "avg_stage_project_value",
+      "question": "What is the average estimated value of projects in the Course of Construction stage?",
+      "gold_cypher": "MATCH (p:Project) WHERE p.stage = 'Course of Construction' RETURN avg(toFloat(p.estimated_value_usd)) AS average_value"
+    },
+    {
+      "id": "AF-01",
+      "category": "ambiguous_fields",
+      "template": "acv_above_millions",
+      "question": "Which companies have an ACV above 1 million?",
+      "gold_cypher": "MATCH (c:Company) WHERE toFloat(c.acv_usd) > 1 RETURN c.name AS company"
+    },
+    {
+      "id": "AF-02",
+      "category": "ambiguous_fields",
+      "template": "acv_above_millions",
+      "question": "Which companies have an ACV above 2 million?",
+      "gold_cypher": "MATCH (c:Company) WHERE toFloat(c.acv_usd) > 2 RETURN c.name AS company"
+    },
+    {
+      "id": "AF-03",
+      "category": "ambiguous_fields",
+      "template": "acv_above_millions",
+      "question": "Which companies have an ACV above 5 million?",
+      "gold_cypher": "MATCH (c:Company) WHERE toFloat(c.acv_usd) > 5 RETURN c.name AS company"
+    },
+    {
+      "id": "AF-04",
+      "category": "ambiguous_fields",
+      "template": "acv_above_millions",
+      "question": "Which companies have an ACV above 15 million?",
+      "gold_cypher": "MATCH (c:Company) WHERE toFloat(c.acv_usd) > 15 RETURN c.name AS company"
+    },
+    {
+      "id": "AF-05",
+      "category": "ambiguous_fields",
+      "template": "estimated_acv_above",
+      "question": "Which companies have an estimated ACV above 500000?",
+      "gold_cypher": "MATCH (c:Company) WHERE toFloat(c.estimated_acv) > 500000 RETURN c.name AS company"
+    },
+    {
+      "id": "AF-06",
+      "category": "ambiguous_fields",
+      "template": "estimated_acv_above",
+      "question": "Which companies have an estimated ACV above 1000000?",
+      "gold_cypher": "MATCH (c:Company) WHERE toFloat(c.estimated_acv) > 1000000 RETURN c.name AS company"
+    },
+    {
+      "id": "AF-07",
+      "category": "ambiguous_fields",
+      "template": "estimated_acv_above",
+      "question": "Which companies have an estimated ACV above 2 million dollars?",
+      "gold_cypher": "MATCH (c:Company) WHERE toFloat(c.estimated_acv) > 2000000 RETURN c.name AS company"
+    },
+    {
+      "id": "AF-08",
+      "category": "ambiguous_fields",
+      "template": "estimated_acv_above",
+      "question": "Which companies have an estimated ACV above 10 million dollars?",
+      "gold_cypher": "MATCH (c:Company) WHERE toFloat(c.estimated_acv) > 10000000 RETURN c.name AS company"
+    },
+    {
+      "id": "AF-09",
+      "category": "ambiguous_fields",
+      "template": "company_acv",
+      "question": "What is the ACV of Summit Development Co?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Summit Development Co' RETURN c.acv_usd AS acv"
+    },
+    {
+      "id": "AF-10",
+      "category": "ambiguous_fields",
+      "template": "company_acv",
+      "question": "What is the ACV of Summit Partners LLC?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Summit Partners LLC' RETURN c.acv_usd AS acv"
+    },
+    {
+      "id": "AF-11",
+      "category": "ambiguous_fields",
+      "template": "company_acv",
+      "question": "What is the ACV of Ironwood Concrete Co?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Ironwood Concrete Co' RETURN c.acv_usd AS acv"
+    },
+    {
+      "id": "AF-12",
+      "category": "ambiguous_fields",
+      "template": "company_estimated_acv",
+      "question": "What is the estimated ACV of Evergreen Builders Ltd?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Evergreen Builders Ltd' RETURN c.estimated_acv AS estimated_acv"
+    },
+    {
+      "id": "AF-13",
+      "category": "ambiguous_fields",
+      "template": "company_estimated_acv",
+      "question": "What is the estimated ACV of Granite Steel Works LLC?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Granite Steel Works LLC' RETURN c.estimated_acv AS estimated_acv"
+    },
+    {
+      "id": "AF-14",
+      "category": "ambiguous_fields",
+      "template": "company_estimated_acv",
+      "question": "What is the estimated ACV of Sterling Partners Inc?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.name = 'Sterling Partners Inc' RETURN c.estimated_acv AS estimated_acv"
+    },
+    {
+      "id": "AF-15",
+      "category": "ambiguous_fields",
+      "template": "company_active_projects",
+      "question": "Which projects of Bluestone Group Inc are active?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Bluestone Group Inc' AND p.is_active = 'true' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "AF-16",
+      "category": "ambiguous_fields",
+      "template": "company_active_projects",
+      "question": "Which projects of Crescent Builders LLC are active?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Crescent Builders LLC' AND p.is_active = 'true' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "AF-17",
+      "category": "ambiguous_fields",
+      "template": "company_active_projects",
+      "question": "Which projects of Summit Concrete LLC are active?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Summit Concrete LLC' AND p.is_active = 'true' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "AF-18",
+      "category": "ambiguous_fields",
+      "template": "company_active_projects",
+      "question": "Which projects of Timberline Group LLC are active?",
+      "gold_cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project) WHERE c.name = 'Timberline Group LLC' AND p.is_active = 'true' RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "AF-19",
+      "category": "ambiguous_fields",
+      "template": "project_value_above_millions",
+      "question": "Which projects have an estimated value above 20 million dollars?",
+      "gold_cypher": "MATCH (p:Project) WHERE toFloat(p.estimated_value_usd) > 20000000 RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "AF-20",
+      "category": "ambiguous_fields",
+      "template": "project_value_above_millions",
+      "question": "Which projects have an estimated value above 22 million dollars?",
+      "gold_cypher": "MATCH (p:Project) WHERE toFloat(p.estimated_value_usd) > 22000000 RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "AF-21",
+      "category": "ambiguous_fields",
+      "template": "project_value_above_millions",
+      "question": "Which projects have an estimated value above 24 million dollars?",
+      "gold_cypher": "MATCH (p:Project) WHERE toFloat(p.estimated_value_usd) > 24000000 RETURN DISTINCT p.name AS project"
+    },
+    {
+      "id": "AF-22",
+      "category": "ambiguous_fields",
+      "template": "highest_acv",
+      "question": "Which company has the highest ACV?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' RETURN c.name AS company ORDER BY toFloat(c.acv_usd) DESC LIMIT 1"
+    },
+    {
+      "id": "AF-23",
+      "category": "ambiguous_fields",
+      "template": "highest_estimated_acv",
+      "question": "Which company has the highest estimated ACV?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' RETURN c.name AS company ORDER BY toFloat(c.estimated_acv) DESC LIMIT 1"
+    },
+    {
+      "id": "AF-24",
+      "category": "ambiguous_fields",
+      "template": "three_lowest_acv",
+      "question": "Which three companies have the lowest ACV?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' RETURN c.name AS company ORDER BY toFloat(c.acv_usd) ASC LIMIT 3"
+    },
+    {
+      "id": "AF-25",
+      "category": "ambiguous_fields",
+      "template": "five_highest_estimated_acv",
+      "question": "Which five companies have the highest estimated ACV?",
+      "gold_cypher": "MATCH (c:Company) WHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' RETURN c.name AS company ORDER BY toFloat(c.estimated_acv) DESC LIMIT 5"
+    }
+  ]
+}

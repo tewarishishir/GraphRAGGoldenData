@@ -1,0 +1,713 @@
+{
+  "model": "llama3.2",
+  "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "options": {
+    "temperature": 0,
+    "seed": 42
+  },
+  "prompt": "CYPHER_SYSTEM_PROMPT from graph_rag.py, unchanged",
+  "generated_at": "2026-12-23T16:26:22+00:00",
+  "total_seconds": 92.8,
+  "queries": {
+    "SH-01": {
+      "question": "Which city is Sterling Contractors Co based in?",
+      "model_output": "MATCH (c:Company {name: 'Sterling Contractors Co'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.city",
+      "cypher": "MATCH (c:Company {name: 'Sterling Contractors Co'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.city",
+      "passes_read_only_check": true,
+      "seconds": 0.65
+    },
+    "SH-02": {
+      "question": "Which city is Crescent Builders LLC based in?",
+      "model_output": "MATCH (c:Company {name: \"Crescent Builders LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.city",
+      "cypher": "MATCH (c:Company {name: \"Crescent Builders LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.city",
+      "passes_read_only_check": true,
+      "seconds": 0.63
+    },
+    "SH-03": {
+      "question": "Which city is Pioneer Construction LLC based in?",
+      "model_output": "MATCH (c:Company {name: 'Pioneer Construction LLC'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.city",
+      "cypher": "MATCH (c:Company {name: 'Pioneer Construction LLC'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.city",
+      "passes_read_only_check": true,
+      "seconds": 0.62
+    },
+    "SH-04": {
+      "question": "What is the website of Unity Builders LLC?",
+      "model_output": "MATCH (c:Company {name: \"Unity Builders LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.website",
+      "cypher": "MATCH (c:Company {name: \"Unity Builders LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.website",
+      "passes_read_only_check": true,
+      "seconds": 0.61
+    },
+    "SH-05": {
+      "question": "What is the website of Summit Concrete LLC?",
+      "model_output": "MATCH (c:Company {name: \"Summit Concrete LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.website",
+      "cypher": "MATCH (c:Company {name: \"Summit Concrete LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.website",
+      "passes_read_only_check": true,
+      "seconds": 0.61
+    },
+    "SH-06": {
+      "question": "What is the website of Granite Steel Works LLC?",
+      "model_output": "MATCH (c:Company {name: \"Granite Steel Works LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.website",
+      "cypher": "MATCH (c:Company {name: \"Granite Steel Works LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN c.website",
+      "passes_read_only_check": true,
+      "seconds": 0.64
+    },
+    "SH-07": {
+      "question": "What is the job title of Morgan Haddad?",
+      "model_output": "MATCH (c:Contact {full_name: 'Morgan Haddad'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(p:Contact)\nRETURN p.job_title",
+      "cypher": "MATCH (c:Contact {full_name: 'Morgan Haddad'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(p:Contact)\nRETURN p.job_title",
+      "passes_read_only_check": true,
+      "seconds": 0.72
+    },
+    "SH-08": {
+      "question": "What is the job title of Jordan Fischer?",
+      "model_output": "MATCH (c:Contact {full_name: 'Jordan Fischer'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(p:Contact)\nRETURN p.job_title",
+      "cypher": "MATCH (c:Contact {full_name: 'Jordan Fischer'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(p:Contact)\nRETURN p.job_title",
+      "passes_read_only_check": true,
+      "seconds": 0.76
+    },
+    "SH-09": {
+      "question": "What is the job title of Logan Chen?",
+      "model_output": "MATCH (c:Contact {full_name: 'Logan Chen'})-[:EMPLOYS]->(p:Contact)\nRETURN p.job_title",
+      "cypher": "MATCH (c:Contact {full_name: 'Logan Chen'})-[:EMPLOYS]->(p:Contact)\nRETURN p.job_title",
+      "passes_read_only_check": true,
+      "seconds": 0.62
+    },
+    "SH-10": {
+      "question": "What is the email address of Jordan Nguyen?",
+      "model_output": "MATCH (c:Contact {full_name: 'Jordan Nguyen'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(p:Company)\nRETURN c.email",
+      "cypher": "MATCH (c:Contact {full_name: 'Jordan Nguyen'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(p:Company)\nRETURN c.email",
+      "passes_read_only_check": true,
+      "seconds": 0.65
+    },
+    "SH-11": {
+      "question": "What is the email address of Casey Novak?",
+      "model_output": "MATCH (c:Contact {full_name: 'Casey Novak'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(p:Company)\nRETURN c.email",
+      "cypher": "MATCH (c:Contact {full_name: 'Casey Novak'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(p:Company)\nRETURN c.email",
+      "passes_read_only_check": true,
+      "seconds": 0.69
+    },
+    "SH-12": {
+      "question": "What is the email address of Hayden Garcia?",
+      "model_output": "MATCH (c:Contact {full_name: 'Hayden Garcia'})-[:EMPLOYS]->(p:Company)\nOPTIONAL MATCH p\nRETURN c.email",
+      "cypher": "MATCH (c:Contact {full_name: 'Hayden Garcia'})-[:EMPLOYS]->(p:Company)\nOPTIONAL MATCH p\nRETURN c.email",
+      "passes_read_only_check": true,
+      "seconds": 0.69
+    },
+    "SH-13": {
+      "question": "What stage is the project Portland Distribution Center in?",
+      "model_output": "MATCH (p:Project {name: 'Portland Distribution Center'})\nRETURN p.stage",
+      "cypher": "MATCH (p:Project {name: 'Portland Distribution Center'})\nRETURN p.stage",
+      "passes_read_only_check": true,
+      "seconds": 0.36
+    },
+    "SH-14": {
+      "question": "What stage is the project Tampa Elementary School Phase 2 in?",
+      "model_output": "MATCH (p:Project {name: 'Tampa Elementary School Phase 2'})\nRETURN p.stage",
+      "cypher": "MATCH (p:Project {name: 'Tampa Elementary School Phase 2'})\nRETURN p.stage",
+      "passes_read_only_check": true,
+      "seconds": 0.44
+    },
+    "SH-15": {
+      "question": "What stage is the project Charlotte Library Renovation Phase 1 in?",
+      "model_output": "MATCH (p:Project {name: 'Charlotte Library Renovation Phase 1'})\nRETURN p.stage",
+      "cypher": "MATCH (p:Project {name: 'Charlotte Library Renovation Phase 1'})\nRETURN p.stage",
+      "passes_read_only_check": true,
+      "seconds": 0.43
+    },
+    "SH-16": {
+      "question": "Which projects does Granite Steel Works LLC participate in?",
+      "model_output": "MATCH (c:Company {name: \"Granite Steel Works LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN p.name AS project_name",
+      "cypher": "MATCH (c:Company {name: \"Granite Steel Works LLC\"})-[:PARTICIPATES_IN]->(p:Project)\nRETURN p.name AS project_name",
+      "passes_read_only_check": true,
+      "seconds": 0.69
+    },
+    "SH-17": {
+      "question": "Which projects does Summit Concrete LLC participate in?",
+      "model_output": "MATCH (c:Company {name: 'Summit Concrete LLC'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN p.name AS project_name",
+      "cypher": "MATCH (c:Company {name: 'Summit Concrete LLC'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN p.name AS project_name",
+      "passes_read_only_check": true,
+      "seconds": 0.68
+    },
+    "SH-18": {
+      "question": "Which projects does Pinnacle Construction Co participate in?",
+      "model_output": "MATCH (c:Company {name: 'Pinnacle Construction Co'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN p.name AS project_name",
+      "cypher": "MATCH (c:Company {name: 'Pinnacle Construction Co'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN p.name AS project_name",
+      "passes_read_only_check": true,
+      "seconds": 0.67
+    },
+    "SH-19": {
+      "question": "Who are the contacts at Pinnacle Construction Co?",
+      "model_output": "MATCH (c:Company {name: \"Pinnacle Construction Co\"})-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "cypher": "MATCH (c:Company {name: \"Pinnacle Construction Co\"})-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "passes_read_only_check": true,
+      "seconds": 0.83
+    },
+    "SH-20": {
+      "question": "Who are the contacts at Pioneer Construction LLC?",
+      "model_output": "MATCH (c:Company {name: \"Pioneer Construction LLC\"})-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name)",
+      "cypher": "MATCH (c:Company {name: \"Pioneer Construction LLC\"})-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name)",
+      "passes_read_only_check": true,
+      "seconds": 0.69
+    },
+    "SH-21": {
+      "question": "Which company does Sam Brennan work for?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Sam Brennan'})\nRETURN c.name AS company_name, c.golden_company_id",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Sam Brennan'})\nRETURN c.name AS company_name, c.golden_company_id",
+      "passes_read_only_check": true,
+      "seconds": 0.72
+    },
+    "SH-22": {
+      "question": "Which company does Jordan Tanaka work for?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Jordan Tanaka'})\nRETURN c.name AS company_name, c.golden_company_id",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Jordan Tanaka'})\nRETURN c.name AS company_name, c.golden_company_id",
+      "passes_read_only_check": true,
+      "seconds": 0.73
+    },
+    "SH-23": {
+      "question": "Which company does Jordan Nguyen work for?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Jordan Nguyen'})\nRETURN c.name AS company_name, c.golden_company_id",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Jordan Nguyen'})\nRETURN c.name AS company_name, c.golden_company_id",
+      "passes_read_only_check": true,
+      "seconds": 0.71
+    },
+    "SH-24": {
+      "question": "Which company participates in the project Denver Bridge Rehabilitation Phase 3?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Denver Bridge Rehabilitation Phase 3'})\nRETURN c.name",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Denver Bridge Rehabilitation Phase 3'})\nRETURN c.name",
+      "passes_read_only_check": true,
+      "seconds": 0.63
+    },
+    "SH-25": {
+      "question": "Which company participates in the project Charlotte Mixed-Use Tower?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Charlotte Mixed-Use Tower'})\nRETURN c.name",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Charlotte Mixed-Use Tower'})\nRETURN c.name",
+      "passes_read_only_check": true,
+      "seconds": 0.61
+    },
+    "MH-01": {
+      "question": "Which projects does the company that employs Skyler Patel participate in?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Skyler Patel'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Skyler Patel'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "passes_read_only_check": true,
+      "seconds": 1.2
+    },
+    "MH-02": {
+      "question": "Which projects does the company that employs Emerson Brennan participate in?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Emerson Brennan'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Emerson Brennan'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "passes_read_only_check": true,
+      "seconds": 1.2
+    },
+    "MH-03": {
+      "question": "Which projects does the company that employs Rowan Mendez participate in?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Rowan Mendez'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Rowan Mendez'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "passes_read_only_check": true,
+      "seconds": 1.24
+    },
+    "MH-04": {
+      "question": "Which projects does the company that employs Parker Mendez participate in?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Parker Mendez'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Parker Mendez'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "passes_read_only_check": true,
+      "seconds": 1.31
+    },
+    "MH-05": {
+      "question": "Which projects does the company that employs Robin Iyer participate in?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Robin Iyer'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact {full_name: 'Robin Iyer'})\nOPTIONAL MATCH (c)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, collect(DISTINCT p) AS projects\nWHERE projects IS NOT NULL\nRETURN projects",
+      "passes_read_only_check": true,
+      "seconds": 1.24
+    },
+    "MH-06": {
+      "question": "Who are the contacts at the company that participates in the project San Diego Mixed-Use Tower Phase 1?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'San Diego Mixed-Use Tower Phase 1'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'San Diego Mixed-Use Tower Phase 1'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "passes_read_only_check": true,
+      "seconds": 1.22
+    },
+    "MH-07": {
+      "question": "Who are the contacts at the company that participates in the project Columbus Hospital Expansion Phase 3?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Columbus Hospital Expansion Phase 3'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Columbus Hospital Expansion Phase 3'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "passes_read_only_check": true,
+      "seconds": 1.12
+    },
+    "MH-08": {
+      "question": "Who are the contacts at the company that participates in the project Seattle Mixed-Use Tower Phase 3?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Seattle Mixed-Use Tower Phase 3'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Seattle Mixed-Use Tower Phase 3'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "passes_read_only_check": true,
+      "seconds": 1.22
+    },
+    "MH-09": {
+      "question": "Who are the contacts at the company that participates in the project Charlotte Medical Office Building Phase 3?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Charlotte Medical Office Building Phase 3'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Charlotte Medical Office Building Phase 3'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "passes_read_only_check": true,
+      "seconds": 1.11
+    },
+    "MH-10": {
+      "question": "Who are the contacts at the company that participates in the project Seattle Data Center Phase 3?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Seattle Data Center Phase 3'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project {name: 'Seattle Data Center Phase 3'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN collect(DISTINCT contact.full_name) AS contacts",
+      "passes_read_only_check": true,
+      "seconds": 1.08
+    },
+    "MH-11": {
+      "question": "Which companies based in San Diego have at least one active project?",
+      "model_output": "MATCH (c:Company {city: 'San Diego'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN c.name AS company_name, c.golden_company_id, p.is_active",
+      "cypher": "MATCH (c:Company {city: 'San Diego'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN c.name AS company_name, c.golden_company_id, p.is_active",
+      "passes_read_only_check": true,
+      "seconds": 0.93
+    },
+    "MH-12": {
+      "question": "Which companies based in Nashville have at least one active project?",
+      "model_output": "MATCH (c:Company {city: 'Nashville'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN c.name AS company_name, c.golden_company_id, p.is_active",
+      "cypher": "MATCH (c:Company {city: 'Nashville'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN c.name AS company_name, c.golden_company_id, p.is_active",
+      "passes_read_only_check": true,
+      "seconds": 0.94
+    },
+    "MH-13": {
+      "question": "Which companies based in Columbus have at least one active project?",
+      "model_output": "MATCH (c:Company {city: 'Columbus'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN c.name AS company_name, c.golden_company_id, p.is_active",
+      "cypher": "MATCH (c:Company {city: 'Columbus'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN c.name AS company_name, c.golden_company_id, p.is_active",
+      "passes_read_only_check": true,
+      "seconds": 0.94
+    },
+    "MH-14": {
+      "question": "Which companies based in Charlotte have at least one active project?",
+      "model_output": "MATCH (c:Company {city: 'Charlotte'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN c.name AS company_name, c.golden_company_id, p.is_active",
+      "cypher": "MATCH (c:Company {city: 'Charlotte'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN c.name AS company_name, c.golden_company_id, p.is_active",
+      "passes_read_only_check": true,
+      "seconds": 0.9
+    },
+    "MH-15": {
+      "question": "Which active projects belong to companies based in Denver?",
+      "model_output": "MATCH (c:Company {city: 'Denver'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN p.name AS project_name, p.estimated_value_usd",
+      "cypher": "MATCH (c:Company {city: 'Denver'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN p.name AS project_name, p.estimated_value_usd",
+      "passes_read_only_check": true,
+      "seconds": 0.84
+    },
+    "MH-16": {
+      "question": "Which active projects belong to companies based in Nashville?",
+      "model_output": "MATCH (c:Company {city: 'Nashville'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN p.name AS project_name, p.estimated_value_usd",
+      "cypher": "MATCH (c:Company {city: 'Nashville'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN p.name AS project_name, p.estimated_value_usd",
+      "passes_read_only_check": true,
+      "seconds": 0.91
+    },
+    "MH-17": {
+      "question": "Which active projects belong to companies based in Boston?",
+      "model_output": "MATCH (c:Company {city: 'Boston'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN p.name AS project_name, p.estimated_value_usd",
+      "cypher": "MATCH (c:Company {city: 'Boston'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN p.name AS project_name, p.estimated_value_usd",
+      "passes_read_only_check": true,
+      "seconds": 0.87
+    },
+    "MH-18": {
+      "question": "Which active projects belong to companies based in San Diego?",
+      "model_output": "MATCH (c:Company {city: 'San Diego'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN p.name AS project_name, p.estimated_value_usd",
+      "cypher": "MATCH (c:Company {city: 'San Diego'})-[:PARTICIPATES_IN]->(p:Project {is_active: 'true'})\nRETURN p.name AS project_name, p.estimated_value_usd",
+      "passes_read_only_check": true,
+      "seconds": 0.89
+    },
+    "MH-19": {
+      "question": "Which companies have a project in the Post-Construction stage and employ a contact with the job title Procurement Lead?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Post-Construction'\nWITH c, p\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Procurement Lead'\nRETURN c.name AS company_name, c.golden_company_id, p.name AS project_name\nORDER BY c.name ASC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Post-Construction'\nWITH c, p\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Procurement Lead'\nRETURN c.name AS company_name, c.golden_company_id, p.name AS project_name\nORDER BY c.name ASC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.63
+    },
+    "MH-20": {
+      "question": "Which companies have a project in the Bidding stage and employ a contact with the job title Project Manager?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Bidding'\nWITH c, p\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Project Manager'\nRETURN c.name AS company_name, c.golden_company_id, p.name AS project_name",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Bidding'\nWITH c, p\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Project Manager'\nRETURN c.name AS company_name, c.golden_company_id, p.name AS project_name",
+      "passes_read_only_check": true,
+      "seconds": 1.42
+    },
+    "MH-21": {
+      "question": "Which companies have a project in the Post-Construction stage and employ a contact with the job title Field Engineer?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Post-Construction'\nWITH c, p\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Field Engineer'\nRETURN c.name AS company_name, c.golden_company_id, p.name AS project_name\nORDER BY c.name ASC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Post-Construction'\nWITH c, p\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Field Engineer'\nRETURN c.name AS company_name, c.golden_company_id, p.name AS project_name\nORDER BY c.name ASC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.61
+    },
+    "MH-22": {
+      "question": "Which companies have a project in the Pre-Construction stage and employ a contact with the job title Superintendent?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Pre-Construction'\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Superintendent'\nRETURN c.name AS company_name, c.golden_company_id, collect(DISTINCT contact.full_name) AS contacts",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Pre-Construction'\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Superintendent'\nRETURN c.name AS company_name, c.golden_company_id, collect(DISTINCT contact.full_name) AS contacts",
+      "passes_read_only_check": true,
+      "seconds": 1.43
+    },
+    "MH-23": {
+      "question": "Which contacts with the job title Project Manager work at companies that have a project in the Course of Construction stage?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Course of Construction'\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Project Manager'\nWITH c, contact\nWHERE contact IS NOT NULL\nRETURN c.name AS company_name, contact.full_name",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Course of Construction'\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Project Manager'\nWITH c, contact\nWHERE contact IS NOT NULL\nRETURN c.name AS company_name, contact.full_name",
+      "passes_read_only_check": true,
+      "seconds": 1.39
+    },
+    "MH-24": {
+      "question": "Which contacts with the job title Field Engineer work at companies that have a project in the Bidding stage?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Bidding'\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Field Engineer'\nWITH c, contact\nWHERE contact IS NOT NULL\nRETURN c.name AS company_name, contact.full_name",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Bidding'\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Field Engineer'\nWITH c, contact\nWHERE contact IS NOT NULL\nRETURN c.name AS company_name, contact.full_name",
+      "passes_read_only_check": true,
+      "seconds": 1.37
+    },
+    "MH-25": {
+      "question": "Which contacts with the job title Project Manager work at companies that have a project in the Warranty stage?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Warranty'\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Project Manager'\nWITH c, contact\nWHERE contact IS NOT NULL\nRETURN c.name AS company_name, contact.full_name",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE p.stage = 'Warranty'\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nWHERE contact.job_title = 'Project Manager'\nWITH c, contact\nWHERE contact IS NOT NULL\nRETURN c.name AS company_name, contact.full_name",
+      "passes_read_only_check": true,
+      "seconds": 1.38
+    },
+    "AG-01": {
+      "question": "How many projects does Vantage Steel Works Ltd have?",
+      "model_output": "MATCH (c:Company {name: 'Vantage Steel Works Ltd'})-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nRETURN project_count",
+      "cypher": "MATCH (c:Company {name: 'Vantage Steel Works Ltd'})-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nRETURN project_count",
+      "passes_read_only_check": true,
+      "seconds": 0.81
+    },
+    "AG-02": {
+      "question": "How many projects does Sterling Contractors Co have?",
+      "model_output": "MATCH (c:Company {name: 'Sterling Contractors Co'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN count(p) AS project_count",
+      "cypher": "MATCH (c:Company {name: 'Sterling Contractors Co'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN count(p) AS project_count",
+      "passes_read_only_check": true,
+      "seconds": 0.69
+    },
+    "AG-03": {
+      "question": "How many projects does Timberline Group LLC have?",
+      "model_output": "MATCH (c:Company {name: 'Timberline Group LLC'})-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nRETURN project_count",
+      "cypher": "MATCH (c:Company {name: 'Timberline Group LLC'})-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nRETURN project_count",
+      "passes_read_only_check": true,
+      "seconds": 0.86
+    },
+    "AG-04": {
+      "question": "How many contacts does Bluestone Builders Co employ?",
+      "model_output": "MATCH (c:Company {name: 'Bluestone Builders Co'})-[:EMPLOYS]->(contact:Contact)\nRETURN count(contact)",
+      "cypher": "MATCH (c:Company {name: 'Bluestone Builders Co'})-[:EMPLOYS]->(contact:Contact)\nRETURN count(contact)",
+      "passes_read_only_check": true,
+      "seconds": 0.63
+    },
+    "AG-05": {
+      "question": "How many contacts does Silverleaf Engineering Ltd employ?",
+      "model_output": "MATCH (c:Company {name: 'Silverleaf Engineering Ltd'})-[:EMPLOYS]->(contact:Contact)\nRETURN count(contact)",
+      "cypher": "MATCH (c:Company {name: 'Silverleaf Engineering Ltd'})-[:EMPLOYS]->(contact:Contact)\nRETURN count(contact)",
+      "passes_read_only_check": true,
+      "seconds": 0.59
+    },
+    "AG-06": {
+      "question": "How many contacts does Summit Partners LLC employ?",
+      "model_output": "MATCH (c:Company {name: \"Summit Partners LLC\"})-[:EMPLOYS]->(contact:Contact)\nRETURN count(contact)",
+      "cypher": "MATCH (c:Company {name: \"Summit Partners LLC\"})-[:EMPLOYS]->(contact:Contact)\nRETURN count(contact)",
+      "passes_read_only_check": true,
+      "seconds": 0.59
+    },
+    "AG-07": {
+      "question": "How many companies are based in Nashville?",
+      "model_output": "MATCH (c:Company)\nWHERE c.city = 'Nashville'\nRETURN count(*)",
+      "cypher": "MATCH (c:Company)\nWHERE c.city = 'Nashville'\nRETURN count(*)",
+      "passes_read_only_check": true,
+      "seconds": 0.39
+    },
+    "AG-08": {
+      "question": "How many companies are based in Chicago?",
+      "model_output": "MATCH (c:Company)\nWHERE c.city = 'Chicago'\nRETURN count(*)",
+      "cypher": "MATCH (c:Company)\nWHERE c.city = 'Chicago'\nRETURN count(*)",
+      "passes_read_only_check": true,
+      "seconds": 0.38
+    },
+    "AG-09": {
+      "question": "How many companies are there?",
+      "model_output": "MATCH (c:Company)\nRETURN count(*)",
+      "cypher": "MATCH (c:Company)\nRETURN count(*)",
+      "passes_read_only_check": true,
+      "seconds": 0.25
+    },
+    "AG-10": {
+      "question": "How many projects are there?",
+      "model_output": "MATCH (p:Project)\nRETURN count(p)",
+      "cypher": "MATCH (p:Project)\nRETURN count(p)",
+      "passes_read_only_check": true,
+      "seconds": 0.24
+    },
+    "AG-11": {
+      "question": "How many active projects are there?",
+      "model_output": "MATCH (p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN count(*)",
+      "cypher": "MATCH (p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN count(*)",
+      "passes_read_only_check": true,
+      "seconds": 0.55
+    },
+    "AG-12": {
+      "question": "Which companies have 2 or more projects?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nWHERE project_count >= 2\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.name AS company_name, c.golden_company_id, project_count, collect(DISTINCT contact.full_name) AS contacts\nORDER BY project_count DESC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nWHERE project_count >= 2\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.name AS company_name, c.golden_company_id, project_count, collect(DISTINCT contact.full_name) AS contacts\nORDER BY project_count DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.64
+    },
+    "AG-13": {
+      "question": "Which companies have 3 or more projects?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nWHERE project_count >= 3\nRETURN c.name AS company_name, c.golden_company_id, project_count",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nWHERE project_count >= 3\nRETURN c.name AS company_name, c.golden_company_id, project_count",
+      "passes_read_only_check": true,
+      "seconds": 0.97
+    },
+    "AG-14": {
+      "question": "Which companies have 5 or more projects?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nWHERE project_count >= 5\nRETURN c.name AS company_name, c.golden_company_id, project_count",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nWHERE project_count >= 5\nRETURN c.name AS company_name, c.golden_company_id, project_count",
+      "passes_read_only_check": true,
+      "seconds": 0.98
+    },
+    "AG-15": {
+      "question": "Which companies have 2 or more active projects?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nWITH c, count(p) AS project_count\nWHERE project_count >= 2\nRETURN c.name AS company_name, c.golden_company_id, project_count\nORDER BY project_count DESC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nWITH c, count(p) AS project_count\nWHERE project_count >= 2\nRETURN c.name AS company_name, c.golden_company_id, project_count\nORDER BY project_count DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.5
+    },
+    "AG-16": {
+      "question": "Which companies have 3 or more active projects?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nWITH c, count(p) AS project_count\nWHERE project_count >= 3\nRETURN c.name AS company_name, c.golden_company_id, project_count",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nWITH c, count(p) AS project_count\nWHERE project_count >= 3\nRETURN c.name AS company_name, c.golden_company_id, project_count",
+      "passes_read_only_check": true,
+      "seconds": 1.3
+    },
+    "AG-17": {
+      "question": "Which companies have 4 or more active projects?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nWITH c, count(p) AS project_count\nWHERE project_count >= 4\nRETURN c.name AS company_name, c.golden_company_id, project_count",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nWITH c, count(p) AS project_count\nWHERE project_count >= 4\nRETURN c.name AS company_name, c.golden_company_id, project_count",
+      "passes_read_only_check": true,
+      "seconds": 1.29
+    },
+    "AG-18": {
+      "question": "Which company has the most projects?",
+      "model_output": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nORDER BY project_count DESC\nLIMIT 1\nRETURN c.name AS company_name, project_count",
+      "cypher": "MATCH (c:Company)-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nORDER BY project_count DESC\nLIMIT 1\nRETURN c.name AS company_name, project_count",
+      "passes_read_only_check": true,
+      "seconds": 0.91
+    },
+    "AG-19": {
+      "question": "Which company employs the most contacts?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact)\nWITH c, count(contact) AS contact_count\nRETURN c.name AS company_name, contact_count\nORDER BY contact_count DESC\nLIMIT 1",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact)\nWITH c, count(contact) AS contact_count\nRETURN c.name AS company_name, contact_count\nORDER BY contact_count DESC\nLIMIT 1",
+      "passes_read_only_check": true,
+      "seconds": 0.87
+    },
+    "AG-20": {
+      "question": "How many projects does each company based in Tampa have?",
+      "model_output": "MATCH (c:Company {city: 'Tampa'})-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nRETURN c.name AS company_name, project_count\nORDER BY project_count DESC\nLIMIT 50",
+      "cypher": "MATCH (c:Company {city: 'Tampa'})-[:PARTICIPATES_IN]->(p:Project)\nWITH c, count(p) AS project_count\nRETURN c.name AS company_name, project_count\nORDER BY project_count DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.09
+    },
+    "AG-21": {
+      "question": "How many projects does each company based in Minneapolis have?",
+      "model_output": "MATCH (c:Company {city: 'Minneapolis'})\nWITH c, count(c)-[:PARTICIPATES_IN]->(p:Project) AS project_count\nRETURN c.name AS company_name, project_count",
+      "cypher": "MATCH (c:Company {city: 'Minneapolis'})\nWITH c, count(c)-[:PARTICIPATES_IN]->(p:Project) AS project_count\nRETURN c.name AS company_name, project_count",
+      "passes_read_only_check": true,
+      "seconds": 0.86
+    },
+    "AG-22": {
+      "question": "How many projects are in each stage?",
+      "model_output": "MATCH (p:Project)\nRETURN p.stage, COUNT(p) AS project_count",
+      "cypher": "MATCH (p:Project)\nRETURN p.stage, COUNT(p) AS project_count",
+      "passes_read_only_check": true,
+      "seconds": 0.36
+    },
+    "AG-23": {
+      "question": "How many contacts have each job title?",
+      "model_output": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact)\nRETURN contact.job_title, COUNT(contact) AS count",
+      "cypher": "MATCH (c:Company)-[:EMPLOYS]->(contact:Contact)\nRETURN contact.job_title, COUNT(contact) AS count",
+      "passes_read_only_check": true,
+      "seconds": 0.54
+    },
+    "AG-24": {
+      "question": "What is the total estimated value of the projects of Evergreen Builders Ltd?",
+      "model_output": "MATCH (c:Company {name: 'Evergreen Builders Ltd'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN sum(p.estimated_value_usd) AS total_estimated_value",
+      "cypher": "MATCH (c:Company {name: 'Evergreen Builders Ltd'})-[:PARTICIPATES_IN]->(p:Project)\nRETURN sum(p.estimated_value_usd) AS total_estimated_value",
+      "passes_read_only_check": true,
+      "seconds": 0.81
+    },
+    "AG-25": {
+      "question": "What is the average estimated value of projects in the Course of Construction stage?",
+      "model_output": "MATCH (p:Project {stage: 'Course of Construction'})\nWITH p, AVG(p.estimated_value_usd) AS average_estimated_value\nRETURN average_estimated_value",
+      "cypher": "MATCH (p:Project {stage: 'Course of Construction'})\nWITH p, AVG(p.estimated_value_usd) AS average_estimated_value\nRETURN average_estimated_value",
+      "passes_read_only_check": true,
+      "seconds": 0.7
+    },
+    "AF-01": {
+      "question": "Which companies have an ACV above 1 million?",
+      "model_output": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 1000000\nRETURN c.name AS company_name, c.acv_usd\nORDER BY toFloat(c.acv_usd) DESC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 1000000\nRETURN c.name AS company_name, c.acv_usd\nORDER BY toFloat(c.acv_usd) DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.26
+    },
+    "AF-02": {
+      "question": "Which companies have an ACV above 2 million?",
+      "model_output": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 2000000\nRETURN c.name AS company_name, c.acv_usd",
+      "cypher": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 2000000\nRETURN c.name AS company_name, c.acv_usd",
+      "passes_read_only_check": true,
+      "seconds": 1.01
+    },
+    "AF-03": {
+      "question": "Which companies have an ACV above 5 million?",
+      "model_output": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 5000000\nRETURN c.name AS company_name, c.acv_usd\nORDER BY toFloat(c.acv_usd) DESC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 5000000\nRETURN c.name AS company_name, c.acv_usd\nORDER BY toFloat(c.acv_usd) DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.29
+    },
+    "AF-04": {
+      "question": "Which companies have an ACV above 15 million?",
+      "model_output": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 15000000\nRETURN c.name AS company_name, c.acv_usd\nORDER BY toFloat(c.acv_usd) DESC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 15000000\nRETURN c.name AS company_name, c.acv_usd\nORDER BY toFloat(c.acv_usd) DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.29
+    },
+    "AF-05": {
+      "question": "Which companies have an estimated ACV above 500000?",
+      "model_output": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 500000\nRETURN c.name AS company_name, c.golden_company_id, c.estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 500000\nRETURN c.name AS company_name, c.golden_company_id, c.estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.36
+    },
+    "AF-06": {
+      "question": "Which companies have an estimated ACV above 1000000?",
+      "model_output": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 1000000\nRETURN c.name AS company_name, c.golden_company_id, toFloat(c.estimated_acv)",
+      "cypher": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 1000000\nRETURN c.name AS company_name, c.golden_company_id, toFloat(c.estimated_acv)",
+      "passes_read_only_check": true,
+      "seconds": 1.18
+    },
+    "AF-07": {
+      "question": "Which companies have an estimated ACV above 2 million dollars?",
+      "model_output": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 2000000\nRETURN c.name AS company_name, c.estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 2000000\nRETURN c.name AS company_name, c.estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.27
+    },
+    "AF-08": {
+      "question": "Which companies have an estimated ACV above 10 million dollars?",
+      "model_output": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 10000000\nRETURN c.name AS company_name, c.estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 50",
+      "cypher": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 10000000\nRETURN c.name AS company_name, c.estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.27
+    },
+    "AF-09": {
+      "question": "What is the ACV of Summit Development Co?",
+      "model_output": "MATCH (c:Company {name: \"Summit Development Co\"})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.acv_usd AS acv",
+      "cypher": "MATCH (c:Company {name: \"Summit Development Co\"})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.acv_usd AS acv",
+      "passes_read_only_check": true,
+      "seconds": 0.78
+    },
+    "AF-10": {
+      "question": "What is the ACV of Summit Partners LLC?",
+      "model_output": "MATCH (c:Company {name: \"Summit Partners LLC\"})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.acv_usd",
+      "cypher": "MATCH (c:Company {name: \"Summit Partners LLC\"})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.acv_usd",
+      "passes_read_only_check": true,
+      "seconds": 0.74
+    },
+    "AF-11": {
+      "question": "What is the ACV of Ironwood Concrete Co?",
+      "model_output": "MATCH (c:Company {name: 'Ironwood Concrete Co'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.acv_usd",
+      "cypher": "MATCH (c:Company {name: 'Ironwood Concrete Co'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.acv_usd",
+      "passes_read_only_check": true,
+      "seconds": 0.72
+    },
+    "AF-12": {
+      "question": "What is the estimated ACV of Evergreen Builders Ltd?",
+      "model_output": "MATCH (c:Company {name: 'Evergreen Builders Ltd'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.estimated_acv",
+      "cypher": "MATCH (c:Company {name: 'Evergreen Builders Ltd'})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.estimated_acv",
+      "passes_read_only_check": true,
+      "seconds": 0.72
+    },
+    "AF-13": {
+      "question": "What is the estimated ACV of Granite Steel Works LLC?",
+      "model_output": "MATCH (c:Company {name: \"Granite Steel Works LLC\"})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.estimated_acv",
+      "cypher": "MATCH (c:Company {name: \"Granite Steel Works LLC\"})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.estimated_acv",
+      "passes_read_only_check": true,
+      "seconds": 0.74
+    },
+    "AF-14": {
+      "question": "What is the estimated ACV of Sterling Partners Inc?",
+      "model_output": "MATCH (c:Company {name: \"Sterling Partners Inc\"})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.estimated_acv",
+      "cypher": "MATCH (c:Company {name: \"Sterling Partners Inc\"})\nOPTIONAL MATCH (c)-[:EMPLOYS]->(contact:Contact)\nRETURN c.estimated_acv",
+      "passes_read_only_check": true,
+      "seconds": 0.72
+    },
+    "AF-15": {
+      "question": "Which projects of Bluestone Group Inc are active?",
+      "model_output": "MATCH (c:Company {name: 'Bluestone Group Inc'})-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN p.name AS project_name, p.is_active, p.estimated_value_usd",
+      "cypher": "MATCH (c:Company {name: 'Bluestone Group Inc'})-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN p.name AS project_name, p.is_active, p.estimated_value_usd",
+      "passes_read_only_check": true,
+      "seconds": 1.24
+    },
+    "AF-16": {
+      "question": "Which projects of Crescent Builders LLC are active?",
+      "model_output": "MATCH (c:Company {name: 'Crescent Builders LLC'})-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN p.name AS project_name, p.is_active",
+      "cypher": "MATCH (c:Company {name: 'Crescent Builders LLC'})-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN p.name AS project_name, p.is_active",
+      "passes_read_only_check": true,
+      "seconds": 1.11
+    },
+    "AF-17": {
+      "question": "Which projects of Summit Concrete LLC are active?",
+      "model_output": "MATCH (c:Company {name: 'Summit Concrete LLC'})-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN p.name AS project_name, p.is_active",
+      "cypher": "MATCH (c:Company {name: 'Summit Concrete LLC'})-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN p.name AS project_name, p.is_active",
+      "passes_read_only_check": true,
+      "seconds": 1.07
+    },
+    "AF-18": {
+      "question": "Which projects of Timberline Group LLC are active?",
+      "model_output": "MATCH (c:Company {name: 'Timberline Group LLC'})-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN p.name AS project_name, p.is_active, p.estimated_value_usd",
+      "cypher": "MATCH (c:Company {name: 'Timberline Group LLC'})-[:PARTICIPATES_IN]->(p:Project)\nWHERE toLower(trim(toString(coalesce(p.is_active, '')))) = 'true'\nRETURN p.name AS project_name, p.is_active, p.estimated_value_usd",
+      "passes_read_only_check": true,
+      "seconds": 1.21
+    },
+    "AF-19": {
+      "question": "Which projects have an estimated value above 20 million dollars?",
+      "model_output": "MATCH (p:Project)\nWHERE p.estimated_value_usd IS NOT NULL AND p.estimated_value_usd <> '' AND toFloat(p.estimated_value_usd) > 20000000\nRETURN p.name AS project_name, p.estimated_value_usd\nORDER BY toFloat(p.estimated_value_usd) DESC\nLIMIT 50",
+      "cypher": "MATCH (p:Project)\nWHERE p.estimated_value_usd IS NOT NULL AND p.estimated_value_usd <> '' AND toFloat(p.estimated_value_usd) > 20000000\nRETURN p.name AS project_name, p.estimated_value_usd\nORDER BY toFloat(p.estimated_value_usd) DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.42
+    },
+    "AF-20": {
+      "question": "Which projects have an estimated value above 22 million dollars?",
+      "model_output": "MATCH (p:Project)\nWHERE p.estimated_value_usd IS NOT NULL AND p.estimated_value_usd <> '' AND toFloat(p.estimated_value_usd) > 22000000\nRETURN p.name AS project_name, p.estimated_value_usd\nORDER BY toFloat(p.estimated_value_usd) DESC\nLIMIT 50",
+      "cypher": "MATCH (p:Project)\nWHERE p.estimated_value_usd IS NOT NULL AND p.estimated_value_usd <> '' AND toFloat(p.estimated_value_usd) > 22000000\nRETURN p.name AS project_name, p.estimated_value_usd\nORDER BY toFloat(p.estimated_value_usd) DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.4
+    },
+    "AF-21": {
+      "question": "Which projects have an estimated value above 24 million dollars?",
+      "model_output": "MATCH (p:Project)\nWHERE p.estimated_value_usd IS NOT NULL AND p.estimated_value_usd <> '' AND toFloat(p.estimated_value_usd) > 24000000\nRETURN p.name AS project_name, p.estimated_value_usd\nORDER BY toFloat(p.estimated_value_usd) DESC\nLIMIT 50",
+      "cypher": "MATCH (p:Project)\nWHERE p.estimated_value_usd IS NOT NULL AND p.estimated_value_usd <> '' AND toFloat(p.estimated_value_usd) > 24000000\nRETURN p.name AS project_name, p.estimated_value_usd\nORDER BY toFloat(p.estimated_value_usd) DESC\nLIMIT 50",
+      "passes_read_only_check": true,
+      "seconds": 1.37
+    },
+    "AF-22": {
+      "question": "Which company has the highest ACV?",
+      "model_output": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 0\nRETURN c.name AS company_name, toFloat(c.acv_usd)",
+      "cypher": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 0\nRETURN c.name AS company_name, toFloat(c.acv_usd)",
+      "passes_read_only_check": true,
+      "seconds": 0.99
+    },
+    "AF-23": {
+      "question": "Which company has the highest estimated ACV?",
+      "model_output": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> ''\nRETURN c.name AS company_name, toFloat(c.estimated_acv) AS estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 1",
+      "cypher": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> ''\nRETURN c.name AS company_name, toFloat(c.estimated_acv) AS estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 1",
+      "passes_read_only_check": true,
+      "seconds": 1.12
+    },
+    "AF-24": {
+      "question": "Which three companies have the lowest ACV?",
+      "model_output": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 0\nRETURN c.name AS company_name, toFloat(c.acv_usd)",
+      "cypher": "MATCH (c:Company)\nWHERE c.acv_usd IS NOT NULL AND c.acv_usd <> '' AND toFloat(c.acv_usd) > 0\nRETURN c.name AS company_name, toFloat(c.acv_usd)",
+      "passes_read_only_check": true,
+      "seconds": 0.99
+    },
+    "AF-25": {
+      "question": "Which five companies have the highest estimated ACV?",
+      "model_output": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 50000\nRETURN c.name AS company_name, c.estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 5",
+      "cypher": "MATCH (c:Company)\nWHERE c.estimated_acv IS NOT NULL AND c.estimated_acv <> '' AND toFloat(c.estimated_acv) > 50000\nRETURN c.name AS company_name, c.estimated_acv\nORDER BY toFloat(c.estimated_acv) DESC\nLIMIT 5",
+      "passes_read_only_check": true,
+      "seconds": 1.25
+    }
+  }
+}

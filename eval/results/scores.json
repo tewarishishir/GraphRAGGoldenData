@@ -1,0 +1,118 @@
+{
+  "questions_per_category": {
+    "single_hop": 25,
+    "multihop": 25,
+    "aggregation": 25,
+    "ambiguous_fields": 25
+  },
+  "scores": {
+    "generated_on_raw": {
+      "single_hop": 15,
+      "multihop": 10,
+      "aggregation": 9,
+      "ambiguous_fields": 13,
+      "overall": 47
+    },
+    "generated_on_golden": {
+      "single_hop": 20,
+      "multihop": 16,
+      "aggregation": 22,
+      "ambiguous_fields": 19,
+      "overall": 77
+    },
+    "gold_on_raw": {
+      "single_hop": 20,
+      "multihop": 14,
+      "aggregation": 11,
+      "ambiguous_fields": 18,
+      "overall": 63
+    },
+    "generated_on_raw_strict": {
+      "single_hop": 9,
+      "multihop": 5,
+      "aggregation": 7,
+      "ambiguous_fields": 3,
+      "overall": 24
+    },
+    "generated_on_golden_strict": {
+      "single_hop": 16,
+      "multihop": 9,
+      "aggregation": 22,
+      "ambiguous_fields": 11,
+      "overall": 58
+    },
+    "gold_on_raw_strict": {
+      "single_hop": 18,
+      "multihop": 10,
+      "aggregation": 9,
+      "ambiguous_fields": 10,
+      "overall": 47
+    }
+  },
+  "flips": {
+    "right_on_golden_wrong_on_raw": [
+      "SH-14",
+      "SH-15",
+      "SH-18",
+      "SH-19",
+      "SH-20",
+      "MH-06",
+      "MH-07",
+      "MH-09",
+      "MH-23",
+      "MH-24",
+      "MH-25",
+      "AG-03",
+      "AG-07",
+      "AG-08",
+      "AG-09",
+      "AG-10",
+      "AG-11",
+      "AG-13",
+      "AG-14",
+      "AG-15",
+      "AG-16",
+      "AG-17",
+      "AG-20",
+      "AG-22",
+      "AF-10",
+      "AF-12",
+      "AF-19",
+      "AF-20",
+      "AF-21",
+      "AF-25"
+    ],
+    "wrong_on_golden_right_on_raw": [],
+    "right_on_both": 47,
+    "wrong_on_both": 23
+  },
+  "generated_queries_with_errors": {
+    "golden": 4,
+    "raw": 4
+  },
+  "generated_queries_rejected_by_read_only_check": 0,
+  "graphs": {
+    "golden": {
+      "Company": 30,
+      "Project": 138,
+      "Contact": 400,
+      "PARTICIPATES_IN": 138,
+      "EMPLOYS": 400
+    },
+    "raw": {
+      "Company": 50,
+      "Project": 150,
+      "Contact": 400,
+      "PARTICIPATES_IN": 150,
+      "EMPLOYS": 400
+    }
+  },
+  "model": "llama3.2",
+  "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "options": {
+    "temperature": 0,
+    "seed": 42
+  },
+  "generated_at": "2026-12-23T16:26:22+00:00",
+  "python": "3.13.5"
+}
